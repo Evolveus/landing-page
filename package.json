@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && npm run pages:fallback",
+    "build": "vite build && node scripts/prerender.mjs && npm run pages:fallback",
     "pages:fallback": "node scripts/create-pages-fallback.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
