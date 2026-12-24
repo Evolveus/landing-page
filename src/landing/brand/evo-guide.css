@@ -1,0 +1,20 @@
+.evo-intro { max-width: 56ch; margin-top: 1.25rem; color: var(--ink-70); font-size: clamp(16px, 1.35vw, 21px); line-height: 1.55; }
+.evo-guide { scroll-margin-top: 75px; padding: clamp(36px, 6vw, 96px) 0; background: #092e22; color: #fff; }
+.evo-guide .hf-eyebrow, .evo-guide a, .evo-guide tfoot { color: #9de7bc; }
+.evo-choices { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 40px; }
+.evo-choices button { color: inherit; background: transparent; border: 1px solid #ffffff55; border-radius: 24px; padding: 12px 16px; font: inherit; cursor: pointer; }
+.evo-choices button:hover, .evo-choices button[aria-pressed=true] { background: #bdf5d6; color: #092e22; }
+.evo-example { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6%; min-height: 340px; }
+.evo-example h2 { font-size: clamp(34px, 4.4vw, 72px); line-height: 1.03; letter-spacing: -.05em; text-wrap: balance; }
+.evo-example p { margin: 20px 0; line-height: 1.6; max-width: 45ch; color: #e2f3ea; }
+.evo-sample { padding: clamp(18px, 3vw, 44px); background: #ffffff0c; border: 1px solid #ffffff33; border-radius: 20px; }
+.evo-sample small { font: 12px var(--mono); color: #bdf5d6; }
+.evo-sample table { width: 100%; text-align: right; border-collapse: collapse; }
+.evo-sample table, .evo-sample h3 { margin-top: 16px; }
+.evo-sample :is(td, th) { padding: 9px 0; border-bottom: 1px solid #ffffff22; }
+.evo-sample th:first-child { text-align: left; font-weight: 500; }
+.evo-sample tfoot { font-weight: 700; }
+@media (max-width: 720px) {
+  .evo-example { grid-template-columns: 1fr; gap: 28px; }
+  .evo-choices button { padding: 12px; font-size: 14px; }
+}

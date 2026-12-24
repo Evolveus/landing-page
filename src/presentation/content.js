@@ -391,9 +391,9 @@ export const DECK = {
     can: [
       { title: 'It can tell you', body: "How a class is doing, the weakest topics, one student's marks, and whether grading has finished." },
       { title: 'It can do', body: 'Draft, update or publish a quiz, start grading, post an announcement, or create a poll. Each change waits for a confirmation.' },
-      { title: 'It connects', body: 'Through WebMCP, to bring assistance into your assessment workflow.' },
+      { title: 'Evo Assists', body: 'Ask how Section B did on the mid-term. See the class average and which topics need another look.' },
     ],
-    notes: 'Demo: ask live which topics a section found hardest. It does not write questions. Check with the team before going into detail on WebMCP: it is on the home page but not yet in our fact sheet.',
+    notes: 'Demo: ask live which topics a section found hardest. Show a proposed change and the confirmation step.',
   },
 
   students: {

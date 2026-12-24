@@ -6,6 +6,7 @@ import { Rv, Nav, Footer, ContactSection } from './chrome';
 import { motionOK, useReveal, useSmoothScroll } from './pageMotion';
 import { UsageFigures } from './figures';
 import { AssessmentHero, AssessmentFeatures } from './HomeFeatures';
+import EvoGuide from './EvoGuide';
 import NetworkTexture from './NetworkTexture';
 import {
   MASTERY_SAMPLE,
@@ -828,6 +829,7 @@ export default function Journey() {
       <Nav clear />
 
       <AssessmentHero />
+      <EvoGuide />
       <AssessmentFeatures />
 
       {/* ── THE STORY: the gate (a pencil tin; scrolling opens it), then
