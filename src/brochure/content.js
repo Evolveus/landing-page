@@ -191,20 +191,20 @@ export const BROCHURE = {
   },
 
   it: {
-    intro: 'Hosted by us or installed on your campus, with the AI models you choose. This chapter is for the IT head who has to sign off.',
+    intro: 'The page for the IT head who has to sign off.',
     hosting: [
-      { title: 'On our cloud', body: 'We host it and look after updates, backups and monitoring.' },
-      { title: 'On your campus', body: 'Installed on your own servers or private cloud, and maintained by us.' },
+      { title: 'On our cloud', body: 'We handle updates, backups and monitoring.' },
+      { title: 'On your campus', body: 'Your servers or private cloud, maintained by us.' },
     ],
     aiTitle: 'Your choice of AI model',
-    ai: "Use the AI models that come with the platform, or connect your university's own. For answers that never leave campus, install on campus and use your own models, or switch AI marking off.",
+    ai: 'Ours or your own. To keep answers on campus, install there and use your own models, or switch AI marking off.',
     dataLabel: 'Data and accounts',
     data: [
-      "Each institution's data is kept apart from every other's.",
-      'Files are served through short-lived links that check permission first.',
+      "Each institution's data is kept separate.",
+      'File links expire and check permission.',
       'Two-factor sign-in and passkeys.',
-      'Admins, semester managers, faculty and students each see only their own tools and data.',
-      'Departments, semesters, batches, courses and labs set up from spreadsheets, with duplicate checks.',
+      'Each role sees only its own tools and data.',
+      'Bulk set-up from spreadsheets.',
     ],
   },
 
@@ -218,7 +218,8 @@ export const BROCHURE = {
 
   cta: {
     kicker: 'Book a walkthrough',
-    text: "Send us a paper you've already set. We'll run it with one of your classes as a real exam, and go through the results with you.",
+    text: "Send us a paper you've set.",
+    sub: "We'll run it with one of your classes as a real exam and go through the results.",
   },
   qr: '/flyer/qr-evolveus.svg',
 };

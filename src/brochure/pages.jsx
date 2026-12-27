@@ -412,6 +412,7 @@ export function Running() {
           <div>
             <span className="br-mono br-cta-k">{cta.kicker}</span>
             <p className="br-cta-text">{cta.text}</p>
+            <p className="br-cta-sub">{cta.sub}</p>
           </div>
           <div className="br-contact">
             <a href={`mailto:${BRAND.email}`}>{BRAND.email}</a>
