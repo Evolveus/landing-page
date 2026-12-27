@@ -120,7 +120,6 @@ export const BROCHURE = {
     ],
 
     inUse: 'In use at',
-    figures: '2,000+ students · 650+ exams · 680K+ answers submitted',
     // §1 of the context doc: adopted, never "developed at" or "built for".
     origin: 'Started by students as a small project, and taken up by the whole School of AI as more faculty asked for it.',
   },
@@ -137,26 +136,8 @@ export const BROCHURE = {
       { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven or more languages. Then AI checks the answer uses the method you asked for.' },
     ],
 
-    // A coding answer, drawn as a card. Sample data: the question and the
-    // answer are made up to show the method check.
+    // Label under every card that uses made-up data.
     sample: 'Sample data',
-    code: {
-      head: 'Question 7 · Coding',
-      mark: 3,
-      was: 6,
-      of: 6,
-      question: 'Return the nth Fibonacci number. Use recursion.',
-      lines: ['def fib(n):', '    a, b = 0, 1', '    for _ in range(n):', '        a, b = b, a + b', '    return a'],
-      tests: 'Test cases',
-      testsResult: '5 of 5 passed',
-      checkLabel: 'Method check',
-      check: 'All tests pass, but the question asks for recursion and this answer uses a loop. Marks reduced.',
-      notes: {
-        tests: 'the tests decide the marks',
-        check: 'AI checks how it was solved',
-        mark: 'it can only take marks away',
-      },
-    },
 
     // What faculty can still do with the marks: one quiet row.
     sayLabel: 'And faculty can',
@@ -165,12 +146,6 @@ export const BROCHURE = {
       { title: 'Change any mark', body: 'a hand-set mark always wins' },
       { title: 'Re-mark one question', body: 'after fixing its rubric or key' },
       { title: 'Stop a run', body: 'and roll its marks back' },
-    ],
-
-    beforeLabel: 'AI before the exam',
-    before: [
-      { title: 'Questions from your notes', body: 'Upload a PDF of up to 25 MB and get up to 50 draft questions on the ideas it teaches, spread across the document. Keep, edit or drop each one.' },
-      { title: 'A rubric to start from', body: 'For each written question, AI drafts the marking guidelines and how the marks split. Faculty edit it before it is used.' },
     ],
   },
 
@@ -231,7 +206,7 @@ export const BROCHURE = {
 
   // Confirmed by the team, 2026-10-05. Its middle sentence ("What used to
   // take three days now takes thirty minutes") is left out: it gives a
-  // second, different time from the cover's 50 hours to 14 minutes.
+  // second time that disagrees with the measured mid-term figure (context §3).
   quote: {
     text: 'Evolveus replaced our existing system overnight, and the difference is stark. Students can actually reflect on their performance while it still matters.',
     by: 'Faculty member, School of AI, Amrita Vishwa Vidyapeetham',
