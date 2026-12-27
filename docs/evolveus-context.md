@@ -70,13 +70,13 @@ a place to write exams.
 
 | Fact | Value | Source / note |
 |---|---|---|
-| Students on the platform | 1,500+ | 1,590 real student accounts in the staging clone (test accounts excluded) |
-| Exams conducted | 2,000+ | Team; includes pre-V2 history not in the current DB |
-| Answers evaluated | 200,000+ | Team; includes pre-V2 history |
+| Students on the platform | 2,000+ | Canva deck slide 13 (2,055) |
+| Exams conducted | 650+ | Canva deck slide 13 (690) |
+| Answers submitted | 680K+ | Canva deck slide 13 (687,409). Also there: 60K+ exam attempts, 26K+ questions, 230+ courses, 80+ faculty, 40,000+ exam hours, 3,000+ attempts in one day |
 | Daily load | A handful of batches write exams most weekdays, about 500 students a day | Team. Do NOT say "1,500 a day" |
 | Marking time | Usually within about 10 minutes of the exam closing | Team. Depends on AI marking load; a scaling question, not a hard limit |
-| Question types | 8: MCQ, multiple select, true/false, fill in the blank, matching, descriptive, file upload, coding | Product docs |
-| Coding languages | 7: Java, Python, C, C++, JavaScript, Octave, Scala | Product docs |
+| Question types | 10: MCQ, multiple select, true/false, fill in the blank, matching, descriptive, file upload, coding, canvas, conversational | Product code, 2026-12-26 |
+| Coding languages | 7 today: Java, Python, C, C++, JavaScript, Octave, Scala. Say more are easy to add (team, 2026-12-27) | Product code |
 | Question tags | Topic, difficulty, Bloom's level, course outcome CO1 to CO8, marks | Product docs |
 | Violation kinds logged | 10 (the site says "ten kinds") | Product; list in §4.3 |
 | Questions from one PDF | Up to 50 per run, PDF up to 25 MB | Product docs |
@@ -123,7 +123,7 @@ coding-test services, proctoring suites).
    and outcome across sections and semesters.
 5. **Your campus, your AI models.** Hosted by us or installed on campus,
    and the university can plug in its own AI models.
-6. **In daily use.** 2,000+ exams and 200,000+ answers at Amrita, about
+6. **In daily use.** 650+ exams and 680K+ answers submitted at Amrita, about
    500 students most weekdays.
 7. **Adopted, not mandated.** It started as a small student project and the
    whole School of AI took it up as demand grew. The people who built it
@@ -159,7 +159,7 @@ objection):
 
 - Question banks by course and topic, shared with colleagues under access
   control.
-- Eight question types in one paper, in sections (Part A, Part B).
+- 10 question types in one paper, in sections (Part A, Part B).
 - Every question tagged by topic, difficulty, Bloom's level, course
   outcome and marks.
 - Bulk MCQ upload from a spreadsheet template.
@@ -177,7 +177,7 @@ objection):
 - Full-screen enforcement: leaving full screen is logged and blocks the
   exam until the student returns.
 - Kiosk mode: the exam starts only from the approved exam environment
-  (Safe Exam Browser); copy, paste and drag-in are locked there.
+  (Safe Exam Browser or the Evolveus kiosk; both are available); copy, paste and drag-in are locked there.
 - Lab restriction by IP subnet: the exam opens only on the lab network.
 - Violation log, ten kinds: tab switch, focus loss, leaving full screen,
   window resize, copy/paste/cut, right-click, developer tools, print/save,
@@ -196,8 +196,8 @@ objection):
 - Objective questions marked by key, instantly.
 - Written answers marked by AI with a reason per mark (§4.2).
 - Code: in-browser editor, run against visible and hidden test cases,
-  part marks per passed case, time and memory limits, seven languages,
-  plus the AI method check.
+  part marks per passed case, time and memory limits, seven languages
+  today (more easy to add), plus the AI method check.
 - File-upload answers marked by faculty.
 - Usually all done within about ten minutes of the exam closing.
 
@@ -369,8 +369,7 @@ existing steps, layout unchanged), then deck.
   Resources column.
 - /compare says "colleges"; the home page says "universities".
 - Flyer and brochure redone. Deck redone on 2026-11-01 from the customer's
-  side (`/ppt`, 20 slides, one per question from the room, copy in
-  `src/presentation/content.js`).
+  side (`/ppt`). Since 2026-12-27 `/ppt` shows the 14-slide Canva deck as is.
 - The home page lists canvas and conversational questions, WebMCP and a
   knowledge-connections view; none is in §4 yet. The deck carries them
   because the home page does, with a speaker note to check before demoing.

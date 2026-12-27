@@ -60,10 +60,10 @@ export function Shot({ src, alt, caption, fig, label, delay = 0 }) {
    one box per digit with the digit written in, and a column of 0 to 9
    bubbles under it with the matching one shaded. The shading runs left
    to right when the strip scrolls into view (see .rg-omr in the CSS).
-   Commas become a narrow gap; a trailing "+" is written after the boxes. */
+   Commas become a narrow gap; a trailing "+" or "K+" is written after the boxes. */
 export function OmrNumber({ text }) {
-  const plus = text.endsWith('+');
-  const groups = text.replace('+', '').split(',');
+  const suffix = text.match(/K?\+?$/)[0];
+  const groups = text.slice(0, text.length - suffix.length).split(',');
   let col = 0;
   return (
     <span className="rg-omr" role="img" aria-label={text}>
@@ -82,7 +82,7 @@ export function OmrNumber({ text }) {
           })}
         </span>
       ))}
-      {plus && <span className="rg-omr-plus">+</span>}
+      {suffix && <span className="rg-omr-plus">{suffix}</span>}
     </span>
   );
 }

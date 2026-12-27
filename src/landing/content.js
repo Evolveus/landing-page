@@ -59,9 +59,9 @@ export const TRUST = {
   logo: '/Amrita_Logo_Banner.svg',
   // Short labels: the digit grids carry the figures.
   figures: [
-    { n: '1,500+', l: 'Students' },
-    { n: '2,000+', l: 'Exams' },
-    { n: '200,000+', l: 'Answers evaluated' },
+    { n: '2,000+', l: 'Students' },
+    { n: '650+', l: 'Exams' },
+    { n: '680K+', l: 'Answers submitted' },
   ],
 };
 
@@ -89,7 +89,7 @@ export const BEFORE = [
     n: '04',
     icon: 'layers',
     title: 'Any mix of question types',
-    body: 'MCQ, true or false, fill in the blank, matching, descriptive, file upload and coding questions can sit in the same paper, with one mark sheet at the end.',
+    body: 'MCQ, true or false, fill in the blank, matching, descriptive, file upload, coding, canvas and conversation questions can sit in the same paper, with one mark sheet at the end.',
   },
 ];
 
@@ -98,7 +98,7 @@ export const SECURITY_PILLARS = [
   {
     icon: 'lock',
     title: 'Locked exam browser',
-    desc: 'An exam can require the Evolveus kiosk browser. Until the student submits, other apps and websites stay closed.',
+    desc: 'An exam can require Safe Exam Browser or the Evolveus kiosk. Until the student submits, other apps and websites stay closed.',
   },
   {
     icon: 'monitor',
@@ -152,9 +152,9 @@ export const EVALUATION = [
     title: 'Run against test cases, then checked for method',
     body: 'Students write and run code in the browser. The program runs against the visible and hidden test cases faculty set, and earns part marks for the cases it passes. When a question asks for a particular approach, such as dynamic programming, an AI check confirms the student used it, even if every test passed.',
     points: [
-      'Seven languages, chosen per question',
+      'Seven languages today, and more are easy to add',
       'Part marks for a partly working program',
-      'Off-method solutions flagged for faculty',
+      'Off-method solutions can lose marks',
       'Time and memory limits set per question',
     ],
   },
@@ -181,8 +181,8 @@ export const MARKING_SHOTS = [
 export const AI_ASSURANCE = [
   {
     icon: 'checkCircle',
-    title: 'Nothing is published until faculty say so',
-    desc: 'Students see results only after a faculty member publishes them. Any mark can be edited before that, and every edit is logged.',
+    title: 'Faculty decide when results go out',
+    desc: 'Students see results when a faculty member publishes them, or on submission if the quiz is set that way. Any mark can be edited, and every edit is logged.',
   },
   {
     icon: 'refresh',
@@ -387,7 +387,7 @@ export const JOURNEY_STEPS = [
     kicker: 'Before the exam',
     title: 'Set the paper from a shared bank',
     body: "Every question is tagged by topic, difficulty and Bloom's level.",
-    facts: ['Eight question types, coding included', 'Questions drafted from your notes'],
+    facts: ['10 question types, coding included', 'Questions drafted from your notes'],
   },
   {
     id: 'security',
@@ -405,7 +405,7 @@ export const JOURNEY_STEPS = [
     kicker: 'After the exam',
     title: 'Graded in about ten minutes',
     body: 'Descriptive and coding answers are graded against your rubric, with a reason for every mark.',
-    facts: ['Faculty approve before results go out', 'Code run against hidden tests'],
+    facts: ['Faculty review before publishing', 'Code run against hidden tests'],
   },
   {
     id: 'reports',
@@ -596,7 +596,7 @@ export const COMPARE_ROWS = [
     criterion: 'Written answers graded automatically',
     detail: 'Long answers read against the rubric your own faculty wrote, returned with a mark and a reason.',
     cells: {
-      evolveus: { v: 'full', t: 'Faculty approve every mark' },
+      evolveus: { v: 'full', t: 'Faculty can change any mark' },
       forms: { v: 'none', t: 'Exact-match answers only' },
       lms: { v: 'none', t: 'Marked by hand, script by script' },
       judge: { v: 'none', t: 'Built for code, not prose' },
@@ -608,7 +608,7 @@ export const COMPARE_ROWS = [
     criterion: 'Coding answers graded by running them',
     detail: 'Students write and run code in the browser; programs are tested against hidden cases and marked on the spot.',
     cells: {
-      evolveus: { v: 'full', t: 'Seven languages, partial marks' },
+      evolveus: { v: 'full', t: '7+ languages, partial marks' },
       forms: { v: 'none', t: 'Not possible' },
       lms: { v: 'part', t: 'Usually a plugin' },
       judge: { v: 'full', t: 'Their strongest ground' },
@@ -620,7 +620,7 @@ export const COMPARE_ROWS = [
     criterion: 'One paper, every kind of question',
     detail: 'Objective, descriptive and coding questions in the same paper, with one mark sheet at the end.',
     cells: {
-      evolveus: { v: 'full', t: 'Eight question types' },
+      evolveus: { v: 'full', t: '10 question types' },
       forms: { v: 'part', t: 'Objective only, in practice' },
       lms: { v: 'part', t: 'Mixed papers, but no code' },
       judge: { v: 'part', t: 'Coding-led by design' },
@@ -727,9 +727,9 @@ export const ABOUT_PAGE = {
     title: 'Everything one exam needs',
     text: 'It started with a few question types. It now runs the whole exam, from the question bank to the reports.',
     items: [
-      { label: 'Eight question types', text: 'Multiple choice, multiple correct, true or false, fill in the blank, matching, descriptive, file upload and coding, in one paper.' },
-      { label: 'Code in seven languages', text: 'Java, Python, C++, JavaScript, C, Octave and Scala, run against visible and hidden test cases, with partial marks.' },
-      { label: 'Marked with a reason', text: 'Written and coding answers are marked against the faculty rubric with a remark for each one. Faculty approve before results go out.' },
+      { label: '10 question types', text: 'Multiple choice, multiple correct, true or false, fill in the blank, matching, descriptive, file upload, coding, canvas and conversation, in one paper.' },
+      { label: 'Code in seven languages and counting', text: 'Java, Python, C++, JavaScript, C, Octave and Scala today, with more easy to add. Code is run against visible and hidden test cases, with partial marks.' },
+      { label: 'Marked with a reason', text: 'Written and coding answers are marked against the faculty rubric with a remark for each one. Faculty can review and change marks before publishing.' },
       { label: 'On our cloud or your campus', text: 'We host it, or we install it on your own servers and keep it running.' },
     ],
   },
