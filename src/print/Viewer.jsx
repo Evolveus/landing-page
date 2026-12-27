@@ -88,14 +88,20 @@ export default function Viewer({ title, docTitle, children }) {
     };
   }, [asking]);
 
-  // Once the chosen theme has drawn, open the print dialog; put the
-  // site's theme back when it closes.
+  // Once the chosen theme has drawn and its screenshots have loaded, open
+  // the print dialog; put the site's theme back when it closes.
   useEffect(() => {
     if (!printing) return;
     const done = () => setPrinting(null);
     window.addEventListener("afterprint", done, { once: true });
-    const frame = requestAnimationFrame(() => requestAnimationFrame(() => window.print()));
+    let cancelled = false;
+    const frame = requestAnimationFrame(() => requestAnimationFrame(async () => {
+      const imgs = [...pagesRef.current.querySelectorAll("img")];
+      await Promise.all(imgs.map((img) => img.decode().catch(() => {})));
+      if (!cancelled) window.print();
+    }));
     return () => {
+      cancelled = true;
       cancelAnimationFrame(frame);
       window.removeEventListener("afterprint", done);
     };
