@@ -27,14 +27,15 @@ export function Foot({ n, total }) {
   );
 }
 
-/* A chapter's opening: its Roman numeral drawn huge in outline, its name
-   and title, and a short paragraph. The numeral is the booklet's
-   equivalent of a question number in the margin of an answer sheet. */
+/* A chapter's opening: Evo, then the chapter's name, title and a short
+   paragraph. One pose a chapter. */
+const POSES = { I: "evo-thinking", II: "evo-listening", III: "evo-happy", IV: "evo-asking", V: "evo" };
+
 export function Opener({ n, intro }) {
   const ch = BROCHURE.chapters.find((c) => c.n === n);
   return (
     <section className="br-opener">
-      <span className="br-numeral" aria-hidden="true">{ch.n}</span>
+      <img className="br-evo" src={`/evo/${POSES[ch.n]}.svg`} alt="" />
       <div className="br-opener-text">
         <span className="br-mono br-chapter">Chapter {ch.n} · {ch.name}</span>
         <h2 className="br-h2">{ch.title}</h2>

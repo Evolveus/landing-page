@@ -310,6 +310,8 @@ export function Students({ dark }) {
         {st.title.map((l) => <span key={l}>{l}</span>)}
       </h2>
       <p className="br-say-lede">{st.lede}</p>
+      {/* The page is a forest panel in both themes, so the screen is the dark one. */}
+      <img className="br-stu-screen" src={st.screen.srcDark} alt={st.screen.alt} />
       <div className="br-stu-body">
         <figure className="br-stu-shot">
           <img src={dark ? st.fig.srcDark : st.fig.src} alt={st.fig.alt} />

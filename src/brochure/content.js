@@ -23,9 +23,9 @@ export const BROCHURE = {
   // Page 2: the case, with the contents.
   caseLabel: 'In this booklet',
   figures: [
-    { n: '1,500+', l: 'students' },
-    { n: '2,000+', l: 'exams' },
-    { n: '200,000+', l: 'answers marked' },
+    { n: '2,000+', l: 'students' },
+    { n: '650+', l: 'exams' },
+    { n: '680K+', l: 'answers submitted' },
   ],
 
   setting: {
@@ -56,7 +56,7 @@ export const BROCHURE = {
       foot: 'Drafted by AI · edit before use',
     },
     stats: [
-      { n: '8', l: 'question types in one paper, in sections' },
+      { n: '10', l: 'question types in one paper, in sections' },
       { n: '50', l: 'draft questions from one PDF of up to 25 MB' },
       { n: 'CO1–8', l: "on every question, with topic, Bloom's level and marks" },
     ],
@@ -66,7 +66,7 @@ export const BROCHURE = {
   sitting: {
     intro: 'The exam opens only where and how you allow, and what happens during it is written down against each attempt.',
     controls: [
-      { title: 'Lab only', body: 'Opens only on the lab network, and in Safe Exam Browser if you want it locked down.' },
+      { title: 'Lab only', body: 'Opens only on the lab network, and in Safe Exam Browser or the Evolveus kiosk if you want it locked down.' },
       { title: 'Full screen held', body: 'Leaving full screen is logged, and the exam waits until the student comes back.' },
       { title: 'Shuffled', body: 'Questions and options in a different order for each student.' },
       { title: 'Saved as they go', body: 'Answers survive a refresh, and the paper submits itself when time is up.' },
@@ -125,7 +125,7 @@ export const BROCHURE = {
     ],
 
     inUse: 'In use at',
-    figures: '1,500+ students · 2,000+ exams · 200,000+ answers marked',
+    figures: '2,000+ students · 650+ exams · 680K+ answers submitted',
     // §1 of the context doc: adopted, never "developed at" or "built for".
     origin: 'Started by students as a small project, and taken up by the whole School of AI as more faculty asked for it.',
   },
@@ -135,11 +135,11 @@ export const BROCHURE = {
     shot: { n: 'Fig. 3', label: 'A written answer, marked', src: '/product/grading-remark.webp', srcDark: '/product/grading-remark-dark.webp', alt: 'A marked descriptive answer: the question, the student response, 2 of 2 marks, and the remark explaining the mark', note: 'the reason, in words a student can read' },
     codeLabel: 'Code',
     codeTitle: 'Passing the tests is not the whole answer',
-    codeBody: 'Code runs against visible and hidden test cases, in seven languages, and the tests decide the marks. Then AI reads it for the method you asked for, such as "must use recursion". That check can only take marks away.',
+    codeBody: 'Code runs against visible and hidden test cases, in seven languages today (more are easy to add), and the tests decide the marks. Then AI reads it for the method you asked for, such as "must use recursion". That check can only take marks away.',
     kinds: [
       { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and fill in the blank, marked by the key as soon as the exam closes. Negative and part marks where you set them.' },
       { n: '02', title: 'Written', ai: true, body: 'Marked by AI against your model answer, keywords and rubric, with a short reason for every mark. You tell it how strict to be.' },
-      { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven languages. Then AI checks the answer uses the method you asked for.' },
+      { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven or more languages. Then AI checks the answer uses the method you asked for.' },
     ],
 
     // A coding answer, drawn as a card. Sample data: the question and the
@@ -186,6 +186,7 @@ export const BROCHURE = {
     label: 'For students',
     title: ['What a student', 'gets back'],
     lede: 'Each student sees their marks question by question, with the reason behind each one, and where they stand by topic.',
+    screen: { src: '/product/role-student.webp', srcDark: '/product/role-student-dark.webp', alt: "A student's insights page: overall average, quizzes attempted, participation and a score trend for each course" },
     fig: { n: 'Fig. 6', label: 'How this attempt went', src: '/product/student-standing.webp', srcDark: '/product/student-standing-dark.webp', alt: "One student's standing: score, class average, rank, answers left blank, pacing, and marks by Bloom's level against the class" },
     items: [
       { title: 'Feedback on every answer', body: 'The mark and the written reason for each question, once results are out.' },
