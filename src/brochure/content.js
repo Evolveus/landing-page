@@ -135,7 +135,7 @@ export const BROCHURE = {
     codeTitle: 'Passing the tests is not the whole answer',
     codeBody: 'Ask for a method, such as recursion. AI checks for it, and can only take marks away.',
     kinds: [
-      { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and blanks, marked by the key.' },
+      { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and blanks, marked by the key. Evo accepts synonyms and small typos in blanks.' },
       { n: '02', title: 'Written', ai: true, body: 'Marked against your rubric, with a reason for every mark.' },
       { n: '03', title: 'Code', ai: true, body: 'Test cases decide the marks. Seven languages, more easy to add.' },
     ],
