@@ -704,3 +704,6 @@
 /* The partner logo is one dark colour, so it is drawn white in the dark theme. */
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hp-trust img { filter: brightness(0) invert(1); opacity: .9; } }
 :root[data-theme="dark"] .hp-trust img { filter: brightness(0) invert(1); opacity: .9; }
+
+/* A site-wide paragraph reset outranks the single class above. */
+.hp-hero .evo-intro { margin-top: 26px; }
