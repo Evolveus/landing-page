@@ -282,6 +282,7 @@
   padding: 20px 0 24px;
 }
 .br-kinds .br-n{ display: block; margin-bottom: 5px; font-size: 12px; }
+.br-sheet .br-kinds p, .br-sheet .br-show-side p{ font-size: 13.5px; }
 
 /* A real screen, large, cut off by the page's left edge. Only its outer
    margin is lost to an office printer's unprinted strip. */
@@ -341,10 +342,10 @@
 .br-sheet .br-stu-list p{ font-size: 13.5px; color: var(--ink-70); }
 
 /* What faculty can still do with the marks: one quiet row (chapter III). */
-.br-can{ margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.br-can{ margin: auto 0 20px; padding-top: 16px; border-top: 1px solid var(--rule); }
 .br-can ul{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
-.br-can li{ font-size: 12px; line-height: 1.4; color: var(--ink-70); }
-.br-can b{ display: block; font-size: 12.5px; font-weight: 600; color: var(--ink); }
+.br-can li{ font-size: 12.5px; line-height: 1.4; color: var(--ink-70); }
+.br-can b{ display: block; font-size: 13.5px; font-weight: 600; color: var(--ink); }
 
 .br-dd--book{ top: 118px; right: 60px; transform: rotate(6deg); }
 .br-dd--chart{ bottom: 120px; right: 70px; transform: rotate(-4deg); }

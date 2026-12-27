@@ -129,15 +129,15 @@ export const BROCHURE = {
   },
 
   marking: {
-    intro: 'Objective answers go by the key. Written answers and code are marked by Evo, the AI inside, against what your faculty set, and every written mark comes back with its reason.',
+    intro: 'Objective answers by key. Written answers and code by Evo, against what you set.',
     shot: { n: 'Fig. 2', label: 'A written answer, marked', src: '/product/grading-remark.webp', srcDark: '/product/grading-remark-dark.webp', alt: 'A marked descriptive answer: the question, the student response, 2 of 2 marks, and the remark explaining the mark', note: 'the reason, in words a student can read' },
     codeLabel: 'Code',
     codeTitle: 'Passing the tests is not the whole answer',
-    codeBody: 'Code runs against visible and hidden test cases, in seven languages today (more are easy to add), and the tests decide the marks. Then AI reads it for the method you asked for, such as "must use recursion". That check can only take marks away.',
+    codeBody: 'Ask for a method, such as recursion. AI checks for it, and can only take marks away.',
     kinds: [
-      { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and fill in the blank, marked as soon as the exam closes. Evo can accept synonyms and small typos in blanks. Negative and part marks where you set them.' },
-      { n: '02', title: 'Written', ai: true, body: 'Marked by AI against your model answer, keywords and rubric, with a short reason for every mark. You tell it how strict to be.' },
-      { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven languages today. Then AI checks the answer uses the method you asked for.' },
+      { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and blanks, marked by the key.' },
+      { n: '02', title: 'Written', ai: true, body: 'Marked against your rubric, with a reason for every mark.' },
+      { n: '03', title: 'Code', ai: true, body: 'Test cases decide the marks. Seven languages, more easy to add.' },
     ],
 
     // Label under every card that uses made-up data.
