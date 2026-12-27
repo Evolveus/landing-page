@@ -356,6 +356,9 @@ existing steps, layout unchanged), then deck.
   about insights, follow-ups or topics that need work instead.
 - Print pieces use copy of their own, not lines lifted from the home
   page.
+- The brochure is skimmed (decided 2026-12-27): each page is a headline,
+  one short sentence and short points. No paragraphs; a new fact replaces
+  a line or stays on the website.
 - Print headlines may be catchy (decided 2026-10-05): short, bold, true
   only of us. Flyer and brochure: "Same score. Different next steps." Still no
   "AI-powered", "AI-driven", "next-gen". Site headlines stay plain.
