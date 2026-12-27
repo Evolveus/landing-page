@@ -1,11 +1,12 @@
 import Viewer from "../print/Viewer";
 import { BRAND, BRAND_LOGO, TRUST } from "../landing/content";
 import { FLYER } from "./content";
+import TwoStudents from "../print/TwoStudents";
 import "./flyer.css";
 
 /* The one-page A4 flyer, drawn like the LinkedIn carousels: a brand-green
-   top with rays and Evo, a chunky white card with the four parts of an
-   exam, then Evo, the facts and the offer. See DESIGN.md §8 for the print rules.
+   top with rays, Evo and two students with one score and two next steps,
+   then the four parts of the platform, Evo, the facts and the offer. See DESIGN.md §8 for the print rules.
 
    Two themes: light for paper, dark for screens (email, chat, a
    projector). On screen it follows the site's theme; Save as PDF asks
@@ -40,6 +41,10 @@ export default function Flyer() {
             </div>
             <p className="fl-sub">{FLYER.sub}</p>
 
+            <TwoStudents />
+          </section>
+
+          <section className="fl-mid">
             <div className="fl-card">
               <h2 className="fl-label">{FLYER.stepsLabel}</h2>
               <ol>
@@ -52,9 +57,6 @@ export default function Flyer() {
                 ))}
               </ol>
             </div>
-          </section>
-
-          <section className="fl-mid">
             <div className="fl-evoline">
               <img src="/evo/evo.svg" alt="" />
               <div>
@@ -62,10 +64,6 @@ export default function Flyer() {
                 <p>{FLYER.evo.body}</p>
               </div>
             </div>
-
-            <p className="fl-also">
-              {FLYER.also.map((x) => <span key={x}>{x}</span>)}
-            </p>
 
             <div className="fl-figs">
               <span className="fl-org">

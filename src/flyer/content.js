@@ -4,24 +4,21 @@
 // (§4, §6). The figures and contact details come from the site's content.
 // The look follows the LinkedIn carousels (Marketing/Launch/Source/posts).
 export const FLYER = {
-  headline: ['Every exam,', 'evolved.'],
-  sub: 'The exam platform for universities: from the first question to the last report, in one place.',
+  headline: ['Same score.', 'Different next steps.'],
+  sub: 'The exam platform for universities that shows what each student should practise next.',
 
   stepsLabel: 'One exam, one system',
   steps: [
-    { n: '01', title: 'Set the paper', body: 'Shared question banks, 10 question types, and code in seven languages with more easy to add.' },
-    { n: '02', title: 'Run the exam', body: 'Safe Exam Browser or the Evolveus kiosk, lab networks only, violation alerts and session replay.' },
-    { n: '03', title: 'Grade it', body: 'Objective answers by key, code by test cases, written answers with a mark and a reason.' },
-    { n: '04', title: 'Act on it', body: 'Class results, course outcomes and the topic each student should practise next.' },
+    { n: '01', title: 'Know each student', body: 'Topic mastery for every student, and the topic to practise next.' },
+    { n: '02', title: 'Set the paper', body: 'Shared question banks, 10 question types, seven coding languages and more easy to add.' },
+    { n: '03', title: 'Run the exam', body: 'Safe Exam Browser or the Evolveus kiosk, lab networks only, alerts and session replay.' },
+    { n: '04', title: 'Grade it', body: 'Objective answers by key, code by test cases, written answers with a mark and a reason.' },
   ],
 
   evo: {
     title: 'With Evo, the AI inside',
     body: 'Drafts questions from your notes, asks follow-ups, suggests marks and answers questions about the class. You stay in charge.',
   },
-  // One quiet line of what else is there.
-  also: ['Courses and materials', "Bloom's and CO tags", 'Excel and QTI import', 'Role-based access', 'Passkeys and 2FA'],
-
   inUse: 'In use at',
   hosting: 'Runs on our cloud or your campus, with your own AI models if you prefer.',
 
