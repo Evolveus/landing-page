@@ -137,7 +137,7 @@
   border: 1px solid var(--brand);
   border-radius: 2px;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 9.5px;
   font-weight: 500;
   letter-spacing: 0.1em;
   line-height: 1.3;
@@ -289,7 +289,7 @@
   gap: 26px;
 }
 .br-bleed img{ display: block; width: 100%; height: auto; }
-.br-cap{ display: block; padding: 8px 0 0; font-size: 8.5px; }
+.br-cap{ display: block; padding: 8px 0 0; font-size: 9.5px; }
 .br-show-side{ display: flex; flex-direction: column; padding-top: 6px; }
 .br-show-side .br-label{ color: var(--brand); }
 .br-note--shot{ margin-top: auto; margin-bottom: 64px; margin-left: -36px; }
@@ -341,7 +341,7 @@
 /* What faculty can still do with the marks: one quiet row (chapter III). */
 .br-can{ margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--rule); }
 .br-can ul{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
-.br-can li{ font-size: 11.5px; line-height: 1.4; color: var(--ink-70); }
+.br-can li{ font-size: 12px; line-height: 1.4; color: var(--ink-70); }
 .br-can b{ display: block; font-size: 12.5px; font-weight: 600; color: var(--ink); }
 
 .br-dd--book{ top: 118px; right: 60px; transform: rotate(6deg); }
@@ -364,9 +364,9 @@
 .br-card-foot{
   padding: 8px 14px;
   border-top: 1px solid var(--rule-soft);
-  font-size: 8.5px;
+  font-size: 9.5px;
 }
-.br-sample{ display: block; margin-top: 7px; font-size: 8px; }
+.br-sample{ display: block; margin-top: 7px; font-size: 9.5px; }
 
 /* ── The case ─────────────────────────────────────────── */
 .br-case-top{
@@ -406,7 +406,7 @@
   padding: 11px 0;
   border-bottom: 1px solid var(--rule-soft);
 }
-.br-eg{ display: block; margin-top: 2px; font-size: 10.5px; color: var(--ink-45); }
+.br-eg{ display: block; margin-top: 2px; font-size: 12px; color: var(--ink-45); }
 
 .br-proof{ margin-top: auto; padding-bottom: 22px; }
 .br-figures{ display: flex; gap: 46px; padding-bottom: 18px; }
@@ -452,23 +452,23 @@
   padding-bottom: 4px;
   border: 1px solid var(--rule);
   border-radius: 2px 8px 2px 2px;
-  font-family: var(--mono); font-size: 7.5px; font-weight: 500;
+  font-family: var(--mono); font-size: 9.5px; font-weight: 500;
   color: var(--brand);
 }
 .br-pdf-file b{ font-size: 12px; font-weight: 600; }
-.br-pdf-file small{ margin-left: 8px; font-size: 10.5px; color: var(--ink-45); }
-.br-pdf-ask{ font-size: 8.5px; }
+.br-pdf-file small{ margin-left: 8px; font-size: 12px; color: var(--ink-45); }
+.br-pdf-ask{ font-size: 9.5px; }
 .br-drafts{ margin: 0; padding: 0 14px; list-style: none; }
 .br-drafts li{ padding: 9px 0; border-bottom: 1px solid var(--rule-soft); }
 .br-drafts li:last-child{ border-bottom: 0; }
-.br-drafts .br-mono{ font-size: 8px; color: var(--brand); }
+.br-drafts .br-mono{ font-size: 9.5px; color: var(--brand); }
 .br-sheet .br-drafts p{ margin-top: 3px; font-size: 12px; font-weight: 600; line-height: 1.35; color: var(--ink); }
 .br-acts{ display: flex; gap: 6px; margin-top: 6px; }
 .br-acts span{
   padding: 1px 8px;
   border: 1px solid var(--rule);
   border-radius: 3px;
-  font-size: 10px; font-weight: 600;
+  font-size: 12px; font-weight: 600;
   color: var(--ink-70);
 }
 .br-acts span:first-child{ border-color: var(--brand); color: var(--brand); }
@@ -481,7 +481,7 @@
   display: flex; justify-content: space-between; gap: 10px;
   padding: 5px 0;
   border-bottom: 1px dashed var(--rule);
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--ink-70);
 }
 .br-rubric li b{ font-family: var(--mono); font-weight: 500; color: var(--brand); }
@@ -508,7 +508,7 @@
   display: flex; flex-wrap: wrap; gap: 4px 0;
   margin-top: 22px;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   color: var(--ink-70);
 }
 .br-sheet .br-also{ gap: 6px 18px; }
@@ -525,9 +525,9 @@
 .br-controls{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 22px; }
 .br-controls .br-n{ display: block; margin-bottom: 4px; font-size: 12px; }
 .br-log{ position: relative; }
-.br-sheet .br-log-sub{ padding: 8px 14px 4px; font-size: 11px; color: var(--ink-45); }
+.br-sheet .br-log-sub{ padding: 8px 14px 4px; font-size: 12px; color: var(--ink-45); }
 .br-log table{ width: calc(100% - 28px); margin: 0 14px 10px; border-collapse: collapse; }
-.br-log td{ padding: 6px 0; border-bottom: 1px solid var(--rule-soft); font-size: 11.5px; color: var(--ink-70); }
+.br-log td{ padding: 6px 0; border-bottom: 1px solid var(--rule-soft); font-size: 12px; color: var(--ink-70); }
 .br-log tr:last-child td{ border-bottom: 0; }
 .br-log td.br-mono{ width: 70px; font-size: 9.5px; letter-spacing: 0.05em; }
 .br-log td:nth-child(2){ width: 82px; font-weight: 600; color: var(--ink); }
@@ -582,7 +582,7 @@
   bottom: 18px;
   white-space: nowrap;
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 9.5px;
   letter-spacing: 0.05em;
   color: var(--ink-70);
 }
@@ -614,7 +614,7 @@
   border: 1px solid var(--rule);
   border-radius: 8px 8px 8px 2px;
   background: var(--card);
-  font-size: 11.5px; line-height: 1.45;
+  font-size: 12px; line-height: 1.45;
 }
 .br-sheet .br-chat-body{ margin-top: 14px; }
 .br-note--chat{ margin-top: 14px; margin-left: 4px; transform: rotate(-2deg); }
