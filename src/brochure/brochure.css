@@ -472,9 +472,9 @@
   color: var(--ink-70);
 }
 .br-acts span:first-child{ border-color: var(--brand); color: var(--brand); }
-.br-note--pdf{ position: absolute; left: calc(100% + 14px); bottom: 34px; width: 210px; }
+.br-note--pdf{ position: absolute; left: calc(100% + 14px); bottom: 54px; width: 210px; }
 
-.br-rubric{ margin-top: 128px; }
+.br-sheet .br-set .br-drafts p, .br-sheet .br-rubric-q{ font-size: 13px; }
 .br-sheet .br-rubric-q{ padding: 10px 14px 4px; font-size: 12px; font-weight: 600; line-height: 1.35; color: var(--ink); }
 .br-rubric ul{ margin: 0; padding: 4px 14px 10px; list-style: none; }
 .br-rubric li{
@@ -490,9 +490,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
-  margin-top: 30px;
-  padding-top: 18px;
-  border-top: 1.5px solid var(--ink);
+  padding-top: 24px;
 }
 .br-stats b{
   display: block;
@@ -503,15 +501,14 @@
   letter-spacing: -0.035em;
   color: var(--brand);
 }
-.br-sheet .br-stats p{ margin-top: 8px; }
+.br-sheet .br-stats p{ margin-top: 8px; font-size: 13.5px; }
 .br-sheet .br-also{
-  display: flex; flex-wrap: wrap; gap: 4px 0;
-  margin-top: 22px;
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--ink-70);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px;
+  margin: auto 0 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 13.5px;
 }
-.br-sheet .br-also{ gap: 6px 18px; }
 .br-also span::before{ content: ''; display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--brand); vertical-align: 1px; }
 
 /* ── Chapter II: sitting ──────────────────────────────── */
@@ -717,5 +714,6 @@
 /* Spare height is shared between a page's blocks (and the foot's own auto
    margin), so it never pools in one band above the footer. */
 .br-replaces, .br-set, .br-stats, .br-sit, .br-show--right, .br-rep{ margin-top: auto; }
-.br-drafts li{ padding: 13px 0; }
+.br-drafts li{ padding: 15px 0; }
+.br-rubric li{ padding: 12px 0; }
 .br-tr{ padding: 14px 0; }

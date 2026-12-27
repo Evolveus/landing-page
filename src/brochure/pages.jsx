@@ -121,6 +121,14 @@ export function Setting() {
       <Doodle at="book" className="br-dd--book" />
       <Opener n="I" intro={st.intro} />
 
+      <div className="br-stats">
+        {st.stats.map((x) => (
+          <div key={x.n}>
+            <b>{x.n}</b>
+            <p>{x.l}</p>
+          </div>
+        ))}
+      </div>
       <div className="br-set">
         <figure className="br-pdf">
           <div className="br-card">
@@ -145,6 +153,7 @@ export function Setting() {
             </ol>
             <div className="br-card-foot br-mono">{pdf.more}</div>
           </div>
+          <figcaption className="br-mono br-sample">{BROCHURE.marking.sample}</figcaption>
           <Note text={pdf.note} className="br-note--pdf" />
         </figure>
 
@@ -165,14 +174,6 @@ export function Setting() {
         </figure>
       </div>
 
-      <div className="br-stats">
-        {st.stats.map((x) => (
-          <div key={x.n}>
-            <b>{x.n}</b>
-            <p>{x.l}</p>
-          </div>
-        ))}
-      </div>
       <p className="br-also">
         {st.more.map((m) => <span key={m}>{m}</span>)}
       </p>

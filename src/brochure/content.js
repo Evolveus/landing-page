@@ -29,7 +29,7 @@ export const BROCHURE = {
   ],
 
   setting: {
-    intro: 'Build the paper from a shared bank, or from the notes you already teach from. Every question carries the tags the reports will need later.',
+    intro: 'Draft a paper from your teaching notes, or build it from a shared bank.',
     // Drawn as a card. Sample data: the file and the questions are made up.
     pdf: {
       label: 'Questions from your notes',
@@ -56,11 +56,11 @@ export const BROCHURE = {
       foot: 'Drafted by AI · edit before use',
     },
     stats: [
-      { n: '10', l: 'question types in one paper, in sections' },
-      { n: '50', l: 'draft questions from one PDF of up to 25 MB' },
-      { n: 'CO1–8', l: "on every question, with topic, Bloom's level and marks" },
+      { n: '10', l: 'question types in one paper' },
+      { n: '50', l: 'draft questions from one PDF, at most' },
+      { n: 'CO1–8', l: "tagged, with topic and Bloom's level" },
     ],
-    more: ['Banks by course and topic, shared with colleagues', 'MCQs uploaded from a spreadsheet', 'Maths in LaTeX, code blocks and images', 'Negative and part marks where you set them'],
+    more: ['Question banks shared with colleagues', 'MCQ upload from a spreadsheet', 'LaTeX maths, code and images', 'Negative and part marking'],
   },
 
   sitting: {
