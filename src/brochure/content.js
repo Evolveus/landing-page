@@ -57,8 +57,8 @@ export const BROCHURE = {
     },
     stats: [
       { n: '10', l: 'question types in one paper' },
-      { n: '50', l: 'draft questions from one PDF, at most' },
-      { n: 'CO1–8', l: "tagged, with topic and Bloom's level" },
+      { n: 'Up to 50', l: 'draft questions from one PDF' },
+      { n: 'CO1–8', l: "on each question, with topic and Bloom's level" },
     ],
     more: ['Question banks shared with colleagues', 'MCQ upload from a spreadsheet', 'LaTeX maths, code and images', 'Negative and part marking'],
   },
