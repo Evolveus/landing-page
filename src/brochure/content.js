@@ -159,14 +159,14 @@ export const BROCHURE = {
   students: {
     label: 'Personalisation',
     title: ['Every student,', 'their own next step'],
-    lede: 'Each student sees their marks question by question, with the reason behind each one, and where they stand by topic.',
+    lede: 'Every mark, the reason for it, and where they stand by topic.',
     screen: { src: '/product/student-trend-dark.webp', alt: "A student's score trend, one line for each course" },
     fig: { n: 'Fig. 1', label: 'How this attempt went', src: '/product/student-standing.webp', srcDark: '/product/student-standing-dark.webp', alt: "One student's standing: score, class average, rank, answers left blank, pacing, and marks by Bloom's level against the class" },
     items: [
-      { title: 'Feedback on every answer', body: 'The mark and the written reason for each question, once results are out.' },
-      { title: 'Where they stand', body: "Score, class average and rank, with marks by Bloom's level set against the class." },
-      { title: 'A knowledge profile', body: 'Their strongest topic and the one to work on next, surer as they answer more questions.' },
-      { title: 'One place for the course', body: 'Active, upcoming, finished and missed quizzes, with announcements and polls.' },
+      { title: 'What to practise next', body: 'Their strongest topic, and the one to work on.' },
+      { title: 'A reason for every mark', body: 'Written feedback, once results are out.' },
+      { title: 'Where they stand', body: "Class average, rank and marks by Bloom's level." },
+      { title: 'One place for the course', body: 'Quizzes, announcements and polls.' },
     ],
   },
 
