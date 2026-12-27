@@ -171,13 +171,13 @@ export const BROCHURE = {
   },
 
   results: {
-    intro: 'Marks come back by question, topic and course outcome, for one class or across sections, so a head of department can see which topic needs time next.',
+    intro: 'See which topic needs time next, for one class or across sections.',
     fig: { n: 'Fig. 3', label: 'How the class performed', src: '/product/cohort-results.webp', srcDark: '/product/cohort-results-dark.webp', alt: 'Class results: mean, spread, range, students below average, and a histogram of scores in ten-point bands' },
     items: [
-      { title: 'The class at a glance', body: 'Mean, median and the spread of scores, with the students to follow up and why: well below the average, answers left blank, or finished unusually fast.' },
-      { title: 'Topic mastery', body: "By topic and course outcome, across sections and semesters. Bloom's level and CO are on every question, so reports add up by outcome. All of it exports to Excel." },
-      { title: 'Topics tagged for you', ai: true, body: 'AI suggests topics for each question and joins names like "DBMS" and "Database Management Systems". Faculty confirm.' },
-      { title: 'For each student', body: 'A breakdown of every question with its written feedback, and a profile of their strongest topic and the next one to work on.' },
+      { title: 'The class at a glance', body: 'Mean, spread, and who to follow up, with the reason.' },
+      { title: 'Topic mastery', body: 'By topic and course outcome. Exports to Excel.' },
+      { title: 'Topics tagged for you', ai: true, body: 'AI suggests them. Faculty confirm.' },
+      { title: 'Every question', body: 'See where the class slipped. Fix a wrong key and re-score.' },
     ],
     assistant: {
       label: 'Ask the assistant',
@@ -186,7 +186,7 @@ export const BROCHURE = {
       // Sample data.
       answer: 'Normalisation (average 41%) and joins (48%). Nine students left both normalisation questions blank.',
       note: 'it asks before it changes anything',
-      body: "Faculty ask about a class, a student or a quiz in plain words. It can also draft or publish a quiz, start marking or post an announcement, and checks with you before it changes anything.",
+      body: 'Ask about a class, a student or a quiz in plain words.',
     },
   },
 
