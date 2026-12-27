@@ -1,53 +1,28 @@
 // ─── Flyer copy ───
-// The flyer has copy of its own: it leads with the whole paper being
-// marked, where the home page tells one exam start to finish. What it may
-// claim, and where each claim belongs, is in docs/evolveus-context.md
+// The flyer says what Evolveus is: the whole exam, start to finish, with
+// Evo as one part of it. What it may claim is in docs/evolveus-context.md
 // (§4, §6). The figures and contact details come from the site's content.
+// The look follows the LinkedIn carousels (Marketing/Launch/Source/posts).
 export const FLYER = {
-  // Catchy is allowed on print (DESIGN.md §7); the second sentence is the
-  // answer to the first worry about AI marking.
-  headline: ['Exams marked by AI.', 'Approved by you.'],
+  headline: ['Every exam,', 'evolved.'],
+  sub: 'The exam platform for universities: from the first question to the last report, in one place.',
 
-  // One real answer from the product, redrawn as a compact card (the
-  // capture is public/product/grading-remark.webp; the question is
-  // shortened, the answer and remark are as marked). Pencil notes in the
-  // margin say what each part is.
-  answer: {
-    head: 'Question 4 · Descriptive',
-    mark: 2,
-    of: 2,
-    question: 'test.txt is in /home/student/Desktop/A/A1. Without changing the working directory, copy it to the Desktop.',
-    answerLabel: "Student's answer",
-    answer: 'cp /home/student/Desktop/A/A1/test.txt /home/student/Desktop',
-    remarkLabel: 'Remark',
-    remark: 'Your answer correctly uses the absolute path to identify the file and the destination directory. You also correctly followed the constraint of not changing the current working directory.',
-    foot: 'Marked by AI against the rubric',
-    edit: 'Edit mark',
-    notes: {
-      mark: 'marked against your rubric',
-      remark: 'a reason, written for every answer',
-      edit: 'faculty can change any mark',
-    },
-  },
-
-  aiLabel: 'Also done with AI',
-  ai: [
-    { n: '01', title: 'Questions from your notes', body: 'Upload a PDF and get up to 50 draft questions to review.' },
-    { n: '02', title: 'A rubric to start from', body: 'Drafted for each written question, for faculty to edit.' },
-    { n: '03', title: 'Code checked for method', body: 'Passing the tests is not enough if the question asked for recursion.' },
-    { n: '04', title: 'Ask the assistant', body: 'Ask how a class did or which topic is weakest, or have it set up a quiz. It checks with you before changing anything.' },
+  stepsLabel: 'One exam, one system',
+  steps: [
+    { n: '01', title: 'Set the paper', body: 'Shared question banks, 10 question types, and code in seven languages with more easy to add.' },
+    { n: '02', title: 'Run the exam', body: 'Safe Exam Browser or the Evolveus kiosk, lab networks only, violation alerts and session replay.' },
+    { n: '03', title: 'Grade it', body: 'Objective answers by key, code by test cases, written answers with a mark and a reason.' },
+    { n: '04', title: 'Act on it', body: 'Class results, course outcomes and the topic each student should practise next.' },
   ],
-  replay: {
-    label: 'Session replay',
-    body: "Replay any student's exam afterwards, answer by answer.",
-  },
 
-  // One quiet line of range, so the flyer hints at what it leaves out.
-  alsoLabel: 'Plus',
-  also: ['Class insights after each exam', 'Topic mastery by section', 'Locked lab exams', "Bloom's and CO tags"],
+  evo: {
+    title: 'With Evo, the AI inside',
+    body: 'Drafts questions from your notes, asks follow-ups, suggests marks and answers questions about the class. You stay in charge.',
+  },
+  // One quiet line of what else is there.
+  also: ['Courses and materials', "Bloom's and CO tags", 'Excel and QTI import', 'Role-based access', 'Passkeys and 2FA'],
 
   inUse: 'In use at',
-  proof: '2,000+ exams · 200,000+ answers marked',
   hosting: 'Runs on our cloud or your campus, with your own AI models if you prefer.',
 
   cta: {

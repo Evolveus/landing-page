@@ -1,310 +1,90 @@
 /* ─────────────────────────────────────────────────────────────
-   The A4 flyer. The site's system (DESIGN.md) set for paper: solid
-   lines that survive an office printer, 14mm margins, nothing
-   animated. Light to print, dark (.fl-sheet--dark) for screens. Its own idea is the pencil: notes written in the
-   margin of a real marked answer, and a few doodles in the corners.
+   The A4 flyer, in the look of the LinkedIn carousels: brand-green
+   rays, a heavy condensed headline, mint pills, a chunky white card.
+   Light to print, dark (.fl-sheet--dark) for screens.
    ───────────────────────────────────────────────────────────── */
-
-/* The handwriting at the weight the flyer uses. index.html loads only a
-   few letters of Caveat at 500 for the site, so the flyer asks for 600,
-   a face of its own that the subset cannot stand in for. */
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap');
-
-/* ── The sheet ────────────────────────────────────────── */
 .fl-sheet{
-  /* Light values, set here so the system theme can't reach the page;
-     .fl-sheet--dark swaps them. Lines are solid: alpha hairlines vanish on office printers. */
-  --paper: #ffffff;
-  --ink: #0d1f17;
-  --ink-70: #3f564a;
-  --ink-45: #6d8378;
-  --rule: #c4ccc7;
-  --rule-soft: #dfe4e0;
-  --paper-2: #f4f6f2;
-  --card: #ffffff;
-  --brand: #0f6b45;
-  --brand-wash: #f0f6f2;
-  --graphite: #3a3f3c;
-  --sans: 'Archivo', 'Inter', system-ui, sans-serif;
-  --mono: 'DM Mono', 'JetBrains Mono', monospace;
-  --hand: 'Caveat', 'Segoe Print', cursive;
+  --green: #056941;
+  --mint: #b4ffcc;
+  --deep: #12251d;
+  --paper: #f6f7ef;
+  --ink: #12251d;
+  --brand: #056941;
 
-  position: relative;
   width: 210mm;
   height: 297mm;
-  box-sizing: border-box;
-  padding: 14mm 14mm 13mm;
   display: flex;
   flex-direction: column;
+  flex-shrink: 0;
+  overflow: hidden;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--sans);
-  font-size: 12.5px;
-  line-height: 1.5;
-  font-variant-ligatures: none;
+  font-family: Archivo, system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
   -webkit-font-smoothing: antialiased;
-  overflow: hidden;
-  flex-shrink: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
-.fl-sheet *, .fl-sheet *::before, .fl-sheet *::after{ box-sizing: border-box; }
-.fl-sheet p, .fl-sheet h1, .fl-sheet h3, .fl-sheet figure{ margin: 0; }
+.fl-sheet--dark{ --green: #04402a; --paper: #0b1411; --ink: #e4eee8; --brand: #3fbf86; --deep: #06100c; }
+.fl-sheet *{ box-sizing: border-box; }
+.fl-sheet :is(p, h1, h2, h3, figure){ margin: 0; }
 .fl-sheet a{ color: inherit; text-decoration: none; }
 
-/* Dark, for screens: the site's dark theme, with its lines made solid. */
-.fl-sheet--dark{
-  --paper: #0b1411;
-  --paper-2: #111c17;
-  --card: #15211c;
-  --ink: #e4eee8;
-  --ink-70: #a7bbb0;
-  --ink-45: #7d9488;
-  --rule: #2b3833;
-  --rule-soft: #1d2924;
-  --brand: #3fbf86;
-  --brand-wash: #10201a;
-  --graphite: #c4ccc7;
+.fl-top{
+  padding: 28px 48px 36px;
+  color: #fff;
+  background:
+    repeating-conic-gradient(from 0deg at 50% 62%, rgba(255,255,255,.045) 0 7.5deg, transparent 7.5deg 15deg),
+    var(--green);
 }
-/* The Amrita mark is a deep red that sinks into the dark page; drawn white. */
-.fl-sheet--dark .fl-org img{ filter: brightness(0) invert(1); opacity: 0.9; }
-/* A QR code needs dark modules on light, so it keeps a white tile. */
-.fl-sheet--dark .fl-qr{ background: #fff; padding: 5px; border-radius: 3px; }
-.fl-sheet--dark .fl-qr img{ width: 64px; height: 64px; }
+.fl-mast{ display: flex; justify-content: space-between; align-items: center; }
+.fl-brand{ display: inline-flex; align-items: center; gap: 9px; font-size: 22px; font-weight: 800; letter-spacing: -0.03em; }
+.fl-brand img{ height: 28px; }
+.fl-tag{ padding: 6px 16px; border-radius: 40px; background: var(--mint); color: #12251d !important; font-weight: 800; font-size: 13px; }
 
-/* ── Type ─────────────────────────────────────────────── */
-.fl-mono{
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--ink-45);
-}
-.fl-h1{
-  font-size: 58px;
-  font-weight: 700;
-  font-stretch: 110%;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
-}
-/* One sentence a line; the second, the faculty's say, in the brand green. */
-.fl-h1 span{ display: block; }
-.fl-h1 span + span{ color: var(--brand); }
-.fl-h3{
-  font-size: 13.5px;
-  font-weight: 600;
-  font-stretch: 105%;
-  line-height: 1.25;
-  letter-spacing: -0.01em;
-}
+.fl-hero{ display: flex; align-items: center; justify-content: space-between; margin-top: 16px; }
+.fl-h1, .fl-h2, .fl-fig b{ font-weight: 800; font-stretch: 62%; text-transform: uppercase; }
+.fl-h1{ font-size: 92px; line-height: .94; letter-spacing: -0.01em; }
+.fl-h1 span{ display: block; white-space: nowrap; }
+.fl-h1 span + span{ color: var(--mint); }
+.fl-evo{ width: 150px; height: 150px; flex-shrink: 0; }
+.fl-sub{ max-width: 44ch; margin-top: 10px !important; font-size: 16px; font-weight: 600; }
 
-/* ── Masthead ─────────────────────────────────────────── */
-.fl-mast{
-  display: flex; align-items: center; justify-content: space-between;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--rule);
-}
-.fl-brand{
-  display: inline-flex; align-items: center; gap: 9px;
-  font-size: 17px; font-weight: 700; font-stretch: 110%; letter-spacing: -0.025em;
-}
-.fl-brand img{ height: 24px; width: auto; display: block; }
-
-/* ── Headline ─────────────────────────────────────────── */
-.fl-hero{ padding: 34px 0 32px; }
-
-/* ── The marked answer, as a card, annotated in pencil ── */
-.fl-ans{ padding-bottom: 34px; }
 .fl-card{
-  position: relative;
-  width: 460px;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  background: var(--card);
+  margin-top: 22px;
+  padding: 20px 26px 22px;
+  background: #fff;
+  color: #12251d;
+  border-radius: 20px;
+  box-shadow: 0 10px 0 rgba(18,37,29,.55);
 }
-.fl-card > *{ position: relative; }
-.fl-card-head{
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 9px 16px;
-  border-bottom: 1px solid var(--rule);
-}
-.fl-mark{
-  position: relative;
-  font-family: var(--mono);
-  font-size: 18px;
-  font-weight: 500;
-  color: var(--brand);
-  line-height: 1;
-}
-.fl-mark small{ font-size: 12px; color: var(--ink-45); }
-.fl-ring{
-  position: absolute;
-  left: -19px; top: -12px;
-  width: 80px; height: 46px;
-  overflow: visible;
-}
-.fl-q{
-  padding: 12px 16px 0;
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.4;
-}
-.fl-card-label{ display: block; font-size: 8.5px; }
-.fl-q + .fl-card-label{ padding: 12px 16px 5px; }
-.fl-code{
-  display: block;
-  margin: 0 16px;
-  padding: 7px 10px;
-  background: var(--paper-2, #f4f6f2);
-  border: 1px solid var(--rule-soft);
-  border-radius: 3px;
-  font-family: var(--mono);
-  font-size: 10.5px;
-  color: var(--ink);
-  white-space: nowrap;
-}
-.fl-remark{
-  margin: 12px 16px 0;
-  padding: 2px 0 2px 12px;
-  border-left: 2px solid var(--brand);
-}
-.fl-remark .fl-card-label{ color: var(--brand); margin-bottom: 4px; }
-.fl-remark p{ font-size: 12px; line-height: 1.45; color: var(--ink-70); }
-.fl-card-foot{
-  display: flex; align-items: center; justify-content: space-between;
-  margin-top: 12px;
-  padding: 8px 16px;
-  border-top: 1px solid var(--rule-soft);
-  font-size: 10.5px;
-  color: var(--ink-45);
-}
-.fl-edit{
-  padding: 3px 9px;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  font-weight: 600;
-  color: var(--ink);
-}
+.fl-label{ display: block; margin: 0; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #056941; }
+.fl-card ol{ display: grid; grid-template-columns: 1fr 1fr; gap: 16px 28px; margin: 12px 0 0; padding: 0; list-style: none; }
+.fl-card li{ border-top: 5px solid #056941; padding-top: 6px; }
+.fl-card li b{ display: block; font-size: 34px; font-weight: 800; font-stretch: 62%; line-height: 1; color: #056941; }
+.fl-card li h3{ font-size: 18px; font-weight: 800; }
+.fl-card li p{ font-size: 12.5px; }
 
-/* Pencil: the ring round the mark, and each note's line and arrow. */
-.fl-ring path, .fl-note path{
-  fill: none;
-  stroke: var(--graphite);
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-/* A note sits in the margin to the card's right, level with its row. */
-.fl-note{
-  position: absolute;
-  left: calc(100% + 10px);
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  width: 216px;
-  font-family: var(--hand);
-  font-weight: 600;
-  font-size: 19px;
-  line-height: 1.05;
-  color: var(--graphite);
-}
-.fl-note svg{ width: 40px; height: 16px; flex-shrink: 0; overflow: visible; }
-/* Rows that sit inside the card's padding reach the margin from further in. */
-.fl-remark .fl-note{ left: calc(100% + 26px); }
-.fl-card-foot .fl-note, .fl-card-head .fl-note{ left: calc(100% + 10px); }
+.fl-mid{ flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; padding: 14px 48px 10px; }
+.fl-evoline{ display: flex; align-items: center; gap: 18px; }
+.fl-evoline img{ width: 78px; height: 78px; flex-shrink: 0; }
+.fl-h2{ font-size: 30px; line-height: 1; color: var(--brand); }
+.fl-evoline p{ margin-top: 5px; font-size: 13px; }
+.fl-also{ display: flex; flex-wrap: wrap; gap: 6px; }
+.fl-also span{ padding: 4px 11px; border: 1.5px solid var(--brand); border-radius: 30px; font-size: 11.5px; font-weight: 700; }
+.fl-figs{ display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.fl-org{ display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700; }
+.fl-org img{ height: 34px; width: auto; }
+.fl-sheet--dark .fl-org img{ filter: brightness(0) invert(1); }
+.fl-fig{ display: flex; flex-direction: column; font-size: 12px; font-weight: 700; }
+.fl-fig b{ font-size: 46px; line-height: 1; color: var(--brand); }
+.fl-hosting{ font-size: 11.5px; opacity: .75; }
 
-/* ── More AI, and session replay ──────────────────────── */
-.fl-ai{ position: relative; padding-top: 30px; border-top: 1px solid var(--rule); }
-.fl-ai-grid{
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 0.9fr);
-  gap: 18px 24px;
-  margin-top: 10px;
-}
-.fl-ai-n{
-  display: block;
-  margin-bottom: 4px;
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--brand);
-}
-.fl-ai-item p{ margin-top: 4px; font-size: 12px; line-height: 1.45; color: var(--ink-70); }
-.fl-replay{
-  grid-column: 3;
-  grid-row: 1 / span 2;
-  align-self: start;
-  padding: 12px 14px 14px;
-  background: var(--brand-wash);
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-}
-.fl-replay .fl-mono{ color: var(--brand); }
-.fl-replay p{ margin-top: 6px; font-size: 13px; font-weight: 600; line-height: 1.35; }
-
-/* ── One line of range ────────────────────────────────── */
-.fl-sheet .fl-also{
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 0;
-  margin-top: 24px;
-  font-family: var(--mono);
-  font-size: 10.5px;
-  color: var(--ink-70);
-}
-.fl-also .fl-mono{ margin-right: 12px; color: var(--brand); }
-.fl-also span + span:not(:nth-child(2))::before{ content: '·'; margin: 0 9px; color: var(--ink-45); }
-
-/* ── In use at, and where it runs ─────────────────────── */
-.fl-proof{
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  margin-top: 16px;
-  padding-top: 14px;
-  border-top: 1px solid var(--rule-soft);
-  font-size: 12px;
-  color: var(--ink-45);
-}
-.fl-org{ display: inline-flex; align-items: center; gap: 9px; }
-.fl-org img{ height: 24px; width: auto; display: block; }
-.fl-proof-n{ font-family: var(--mono); font-size: 11px; color: var(--ink-70); }
-.fl-hosting{ margin-top: 8px; font-size: 12px; color: var(--ink-45); }
-
-/* ── The walkthrough offer ────────────────────────────── */
-.fl-cta{
-  margin-top: auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
-  gap: 22px;
-  align-items: end;
-  padding-top: 16px;
-  border-top: 1.5px solid var(--ink);
-}
-.fl-cta-k{ display: block; margin-bottom: 6px; color: var(--brand); }
-.fl-cta-text p{
-  max-width: 30ch;
-  font-size: 18px;
-  font-weight: 600;
-  font-stretch: 105%;
-  line-height: 1.25;
-  letter-spacing: -0.015em;
-}
-.fl-contact{ display: flex; flex-direction: column; align-items: flex-end; gap: 3px; text-align: right; }
-.fl-contact a{ font-size: 12.5px; font-weight: 600; }
-.fl-qr, .fl-qr img{ width: 74px; height: 74px; display: block; }
-
-/* ── Doodles ──────────────────────────────────────────── */
-.fl-dd{ position: absolute; width: 46px; height: 46px; overflow: visible; }
-.fl-dd path{
-  fill: none;
-  stroke: var(--graphite);
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  opacity: 0.4;
-}
-.fl-dd--bulb{ top: 18px; left: 150px; width: 40px; height: 40px; transform: rotate(8deg); }
-.fl-dd--aplus{ bottom: 150px; right: 70px; width: 40px; height: 40px; transform: rotate(-5deg); }
+.fl-cta{ display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 48px 22px; background: var(--deep); color: #fff; }
+.fl-cta .fl-label{ color: var(--mint); }
+.fl-cta p{ max-width: 34ch; margin: 4px 0 8px; font-size: 19px; font-weight: 800; line-height: 1.2; }
+.fl-contact{ display: flex; gap: 18px; font-size: 12.5px; font-weight: 600; }
+.fl-qr{ flex-shrink: 0; padding: 6px; border-radius: 8px; background: #fff; }
+.fl-qr img{ display: block; width: 78px; height: 78px; }
