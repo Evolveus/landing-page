@@ -34,7 +34,7 @@
 
 .fl-top{
   position: relative;
-  padding: 26px 48px 22px;
+  padding: 26px 54px 22px;
   color: #fff;
   background:
     repeating-conic-gradient(from 0deg at 50% 62%, rgba(255,255,255,.045) 0 7.5deg, transparent 7.5deg 15deg),
@@ -64,7 +64,7 @@
 .fl-card li p{ font-size: 12px; }
 .fl-card .fl-label{ color: var(--brand); }
 
-.fl-mid{ flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; padding: 14px 48px 10px; }
+.fl-mid{ flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; padding: 14px 54px 10px; }
 .fl-evoline{ display: flex; align-items: center; gap: 18px; }
 .fl-evoline img{ width: 62px; height: 62px; flex-shrink: 0; }
 .fl-h2{ font-size: 26px; line-height: 1; color: var(--brand); }
@@ -77,9 +77,9 @@
 .fl-sheet--dark .fl-org img{ filter: brightness(0) invert(1); }
 .fl-fig{ display: flex; flex-direction: column; font-size: 12px; font-weight: 700; }
 .fl-fig b{ font-size: 46px; line-height: 1; color: var(--brand); }
-.fl-hosting{ font-size: 11.5px; opacity: .75; }
+.fl-hosting{ font-size: 12px; opacity: .75; }
 
-.fl-cta{ display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 48px 22px; background: var(--deep); color: #fff; }
+.fl-cta{ display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 54px 22px; background: var(--deep); color: #fff; }
 .fl-cta .fl-label{ color: var(--mint); }
 .fl-cta p{ max-width: 34ch; margin: 4px 0 8px; font-size: 19px; font-weight: 800; line-height: 1.2; }
 .fl-contact{ display: flex; gap: 18px; font-size: 12.5px; font-weight: 600; }
