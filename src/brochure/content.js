@@ -121,7 +121,7 @@ export const BROCHURE = {
 
     inUse: 'In use at',
     // §1 of the context doc: adopted, never "developed at" or "built for".
-    origin: 'Started by students as a small project, and taken up by the whole School of AI as more faculty asked for it.',
+    origin: 'Started by students as a small project. The whole School of AI adopted it as demand grew.',
   },
 
   marking: {
