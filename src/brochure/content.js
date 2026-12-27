@@ -64,17 +64,17 @@ export const BROCHURE = {
   },
 
   sitting: {
-    intro: 'The exam opens only where and how you allow, and what happens during it is written down against each attempt.',
+    intro: 'You set where the exam opens. Each attempt keeps its own log.',
     controls: [
-      { title: 'Lab only', body: 'Opens only on the lab network, and in Safe Exam Browser or the Evolveus kiosk if you want it locked down.' },
-      { title: 'Full screen held', body: 'Leaving full screen is logged, and the exam waits until the student comes back.' },
-      { title: 'Shuffled', body: 'Questions and options in a different order for each student.' },
-      { title: 'Saved as they go', body: 'Answers survive a refresh, and the paper submits itself when time is up.' },
+      { title: 'Locked to the lab', body: 'Lab network only, in Safe Exam Browser or the Evolveus kiosk.' },
+      { title: 'Full screen held', body: 'Leaving it is logged and pauses the exam.' },
+      { title: 'Shuffled', body: 'A different order for each student.' },
+      { title: 'Saved as they go', body: 'Survives a refresh. Submits at time-up.' },
     ],
     // Sample data, with students as numbers, never names.
     log: {
       label: 'Violation log',
-      sub: 'Ten kinds, recorded against the attempt. Visible to faculty only.',
+      sub: 'Ten kinds of violation. Only faculty see it.',
       rows: [
         { t: '10:14:02', who: 'Student 14', kind: 'Tab switch' },
         { t: '10:21:47', who: 'Student 31', kind: 'Left full screen' },
@@ -86,8 +86,8 @@ export const BROCHURE = {
     },
     replay: {
       label: 'Session replay',
-      title: "Watch an attempt again, step by step",
-      body: "Afterwards, open any student's attempt in the real exam screen and step through it: each answer, each move between questions, each violation and each code run.",
+      title: 'Replay any attempt, step by step',
+      body: 'Step through any attempt in the real exam screen: answers, violations and code runs. No video.',
       // A drawn timeline of one attempt. Sample data.
       steps: [
         { at: 0, l: 'Start' },

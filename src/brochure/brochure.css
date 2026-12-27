@@ -512,16 +512,11 @@
 .br-also span::before{ content: ''; display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--brand); vertical-align: 1px; }
 
 /* ── Chapter II: sitting ──────────────────────────────── */
-.br-sit{
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 360px;
-  gap: 30px;
-  align-items: start;
-  padding-top: 26px;
-}
-.br-controls{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 22px; }
+.br-sit{ padding-top: 24px; }
+.br-controls{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.br-sheet .br-controls p{ font-size: 13px; }
 .br-controls .br-n{ display: block; margin-bottom: 4px; font-size: 12px; }
-.br-log{ position: relative; }
+.br-log{ position: relative; width: 460px; margin-top: 30px; }
 .br-sheet .br-log-sub{ padding: 8px 14px 4px; font-size: 12px; color: var(--ink-45); }
 .br-log table{ width: calc(100% - 28px); margin: 0 14px 10px; border-collapse: collapse; }
 .br-log td{ padding: 6px 0; border-bottom: 1px solid var(--rule-soft); font-size: 12px; color: var(--ink-70); }
@@ -535,14 +530,11 @@
   border-radius: 50%;
   background: var(--flag);
 }
-.br-note--log{ margin-top: 10px; margin-left: 140px; transform: rotate(-2deg); }
-.br-note--log svg{ transform: rotate(60deg); }
+.br-note--log{ position: absolute; left: calc(100% + 16px); top: 90px; width: 200px; transform: rotate(-2deg); }
 
 .br-replay{
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr);
-  gap: 30px;
-  align-items: center;
+  gap: 8px;
   margin-top: auto;
   margin-bottom: 26px;
   padding: 22px 24px 20px;
@@ -713,7 +705,8 @@
 
 /* Spare height is shared between a page's blocks (and the foot's own auto
    margin), so it never pools in one band above the footer. */
-.br-replaces, .br-set, .br-stats, .br-sit, .br-show--right, .br-rep{ margin-top: auto; }
+.br-replaces, .br-set, .br-show--right, .br-rep{ margin-top: auto; }
+.br-sheet .br-replay-text p{ font-size: 13.5px; }
 .br-drafts li{ padding: 15px 0; }
 .br-rubric li{ padding: 12px 0; }
 .br-tr{ padding: 14px 0; }
