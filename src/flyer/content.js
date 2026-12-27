@@ -11,7 +11,7 @@ export const FLYER = {
   steps: [
     { n: '01', title: 'Know each student', body: 'Topic mastery for every student, and the topic to practise next.' },
     { n: '02', title: 'Set the paper', body: 'Shared question banks, 10 question types, seven coding languages and more easy to add.' },
-    { n: '03', title: 'Run the exam', body: 'Safe Exam Browser or the Evolveus kiosk, lab networks only, alerts and session replay.' },
+    { n: '03', title: 'Run the exam', body: 'Safe Exam Browser or the Evolveus kiosk, lab networks only, a violation log and session replay.' },
     { n: '04', title: 'Grade it', body: 'Objective answers by key, code by test cases, written answers with a mark and a reason.' },
   ],
 
