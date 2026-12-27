@@ -133,7 +133,7 @@ export const BROCHURE = {
     kinds: [
       { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and fill in the blank, marked as soon as the exam closes. Evo can accept synonyms and small typos in blanks. Negative and part marks where you set them.' },
       { n: '02', title: 'Written', ai: true, body: 'Marked by AI against your model answer, keywords and rubric, with a short reason for every mark. You tell it how strict to be.' },
-      { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven or more languages. Then AI checks the answer uses the method you asked for.' },
+      { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven languages today. Then AI checks the answer uses the method you asked for.' },
     ],
 
     // Label under every card that uses made-up data.
