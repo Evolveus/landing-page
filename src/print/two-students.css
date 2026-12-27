@@ -7,4 +7,3 @@
 .ts-row i.ts-weak{ background: #e0a23b; }
 .ts-row em{ font-style: normal; font-weight: 700; text-align: right; }
 .ts p.ts-next{ display: inline-block; margin: 12px 0 0; padding: 4px 12px; border-radius: 30px; background: #fdf0d8; color: #7a4d00; font-size: 12px; font-weight: 800; }
-.ts figcaption{ grid-column: 1 / -1; font-size: 10px; opacity: .65; }

@@ -1,7 +1,7 @@
 import "./two-students.css";
 
 /* Personalisation in one picture: two students, one score, two different
-   next steps (deck slide 11). Made-up figures, so it says "Example". */
+   next steps (deck slide 11). The figures are made up. */
 const STUDENTS = [
   { name: "Student A", topics: [["Trees", 90], ["Graphs", 40], ["Sorting", 85]] },
   { name: "Student B", topics: [["Trees", 45], ["Graphs", 91], ["Sorting", 80]] },
@@ -29,7 +29,6 @@ export default function TwoStudents() {
           <p className="ts-next">Practise next: {weakest(s.topics)[0]}</p>
         </div>
       ))}
-      <figcaption>Example</figcaption>
     </figure>
   );
 }
