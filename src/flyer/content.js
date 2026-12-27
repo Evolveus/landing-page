@@ -17,7 +17,7 @@ export const FLYER = {
 
   evo: {
     title: 'With Evo, the AI inside',
-    body: 'Drafts questions from your notes, asks follow-ups, suggests marks and answers questions about the class. You stay in charge.',
+    body: 'Drafts questions from your notes, suggests marks and answers questions about the class. You stay in charge.',
   },
   inUse: 'In use at',
   hosting: 'Runs on our cloud or your campus, with your own AI models if you prefer.',
