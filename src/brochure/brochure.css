@@ -295,7 +295,7 @@
 .br-note--shot{ margin-top: auto; margin-bottom: 64px; margin-left: -36px; }
 
 /* ── For students (on the panel) ──────────────────────── */
-.br-stu{ position: relative; flex: 1; display: flex; flex-direction: column; padding-top: 40px; }
+.br-stu{ position: relative; flex: 1; display: flex; flex-direction: column; padding-top: 22px; }
 .br-stu > .br-label{ color: var(--brand); }
 .br-say-title{
   font-size: 64px;
@@ -307,7 +307,7 @@
 .br-say-title span{ display: block; }
 .br-say-title span + span{ color: var(--brand); }
 .br-sheet .br-say-lede{ margin-top: 22px; max-width: 44ch; font-size: 15px; line-height: 1.45; }
-.br-stu-screen{ display: block; width: 100%; height: auto; margin-top: 30px; border-radius: 6px; }
+.br-stu-screen{ display: block; width: 100%; height: auto; margin: 22px 0; border-radius: 6px; }
 .br-stu-body{
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
