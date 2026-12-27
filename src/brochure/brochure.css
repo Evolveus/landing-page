@@ -242,6 +242,7 @@
 .br-sheet .br-cover-tag{
   margin-top: 36px;
   max-width: 34ch;
+  text-wrap: balance;
   font-size: 17px;
   line-height: 1.4;
   color: var(--ink-70);
