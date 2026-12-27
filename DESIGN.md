@@ -101,7 +101,7 @@ Use these, and only where they carry something.
 - **Digit-grid figures** (`OmrNumber` in `figures.jsx`). A proof number is
   written the way a roll number is filled in: one box per digit, a column
   of 0 to 9 bubbles under it, the matching one shaded. Used for the usage
-  figures (1,500+ students, 2,000+ exams, 200,000+ answers). Short labels
+  figures (2,000+ students, 650+ exams, 680K+ answers submitted). Short labels
   under them; the grid carries the number.
 - **The specimen mat** (`Exhibit`). A real product screenshot sits on a
   card drawn like a specimen sheet: timing marks down the left edge, a
@@ -204,41 +204,8 @@ The web rules carry over with these changes.
 
 ## 9. Slides (16:9 deck)
 
-The deck is `/ppt` (`src/presentation/`): copy in `content.js`, slides in
-`slides.jsx`, styles in `deck.css`. It is presented in a room, so it is
-told in order and leaves the detail to the speaker and the live demo.
-
-- **A fixed canvas.** Every slide is drawn at 1440×810 and scaled to the
-  window as a whole, so a layout reads the same on a laptop and a
-  projector. Sizes in `deck.css` are canvas pixels; no vw or clamp().
-  Body text at least 14px on the canvas, slide titles 36 to 38px, mono 11px+.
-- **Solid lines,** as on paper (§8): projectors wash out alpha lines.
-- **The customer's questions are the spine.** After the cover and a list
-  of what the exam office answers for, each slide is one question from
-  the room, in their words, numbered in the margin (Q1 to Q17) with who
-  tends to ask it and the short answer straight under it. The running
-  head is an answer sheet: a bubble per question, grouped into five parts
-  (Before, On the day, Marking, Results, Deciding), shaded as they are
-  answered and all shaded on the close. The deck's own control bar is a
-  row of answer bubbles too, one per slide.
-- **One idea per slide.** The question numbers on the worry list are links,
-  so the speaker can jump to whatever the room cares about first.
-- **It says what it does not do.** Q16 lists the limits from
-  `docs/evolveus-context.md` §5 and what to do about each.
-- **Real screens on the specimen mat,** with a plain caption under them
-  ("Real screen."), no figure numbers. Screens not captured yet are drawn
-  as cards with "Sample data" under them. Crop a real screen rather than
-  show labels it cuts short.
-- **Fewer labels.** No spaced-out mono eyebrows above titles, no "AI"
-  badges scattered over cards: Q9 names each job AI does and who checks it. Mono stays for the step row, times and code.
-- **One pencil note in the deck,** where a person would mark the real
-  screen. Repeated notes read as a template.
-- **The cover has no slogan:** the logo and name, one plain line of what
-  it is, and "In use at" Amrita, over a faint field of answer-sheet rows.
-- **Pacing:** the forest panel for "who answers for the AI" (Q9) and the
-  close, paper for the rest.
-- **Light and dark** follow the site's theme (T toggles it). Save as PDF
-  prints every slide on a 16:9 page in the theme on screen; the page size
-  is set while the deck is open, since the print viewer's A4 `@page`
-  loads on every route.
-- **Speaker notes** (N) hold the demo cues; they never appear on a slide.
+The deck lives in Canva ("EvolveUs-PPT") and `/ppt` (`src/presentation/`)
+shows it slide for slide, as exported images. Change the deck in Canva,
+never here: then export it as PDF to `public/ppt/evolveus-deck.pdf`,
+render each page to `public/ppt/s-NN.webp`, and keep the alt texts in
+`PresentationPage.jsx` in step.
