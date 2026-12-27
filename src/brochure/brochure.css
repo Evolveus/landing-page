@@ -375,16 +375,13 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) 230px;
   gap: 40px;
-  padding: 40px 0 34px;
+  padding: 36px 0 32px;
 }
-.br-sheet .br-case-lede{
-  font-size: 21px;
-  font-weight: 500;
-  font-stretch: 104%;
-  line-height: 1.4;
-  letter-spacing: -0.015em;
-  color: var(--ink);
-}
+.br-case-top .br-h2{ font-size: 42px; line-height: 1.04; }
+.br-sheet .br-case-lede{ margin-top: 18px; font-size: 17px; line-height: 1.45; text-wrap: balance; }
+.br-points{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.br-points > div{ padding-top: 12px; border-top: 4px solid var(--brand); }
+.br-sheet .br-points p{ margin-top: 6px; font-size: 13.5px; }
 .br-contents ol{ margin: 0; padding: 0; list-style: none; border-top: 1.5px solid var(--ink); }
 .br-contents li{
   display: grid;
@@ -398,13 +395,14 @@
 .br-contents-n{ font-family: var(--mono); font-size: 11px; color: var(--brand); }
 .br-contents-say{ font-weight: 500; color: var(--ink-70); }
 
-.br-replaces{ padding-top: 26px; border-top: 1px solid var(--rule); }
+.br-sheet .br-tr p{ font-size: 13px; }
 .br-replaces .br-h2{ margin-bottom: 16px; }
 .br-table{ border-top: 1.5px solid var(--ink); }
 .br-tr{
   display: grid;
   grid-template-columns: 200px minmax(0, 1fr);
   gap: 24px;
+  align-items: center;
   padding: 11px 0;
   border-bottom: 1px solid var(--rule-soft);
 }

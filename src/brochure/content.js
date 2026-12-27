@@ -106,17 +106,21 @@ export const BROCHURE = {
     headline: ['Same score.', 'Different next steps.'],
     // Under the headline, on the cover.
     tag: 'The exam platform for universities that shows what each student should practise next.',
-    lede: "Evolveus shows what each student knows and what to practise next. It gets there by running the whole exam in one system: the question bank, the exam, grading with a reason for each mark, and reports by topic and course outcome. Evo, the AI inside, drafts questions and suggests marks; faculty check them and decide when students see them.",
-
-    replacesLabel: 'The alternatives',
+    title: 'Know what each student should practise next',
+    lede: 'One system sets the paper, runs the exam, marks it and reports by topic.',
+    points: [
+      { title: 'For each student', body: 'Their strongest topic, and the one to work on next.' },
+      { title: 'The whole paper', body: 'MCQ, written and coding answers, all marked.' },
+      { title: 'Faculty sign off', body: 'Evo, the AI inside, drafts and suggests. You decide.' },
+    ],
     replacesTitle: 'What it replaces',
     // Categories, never a claim about a named product (see COMPARE in
     // src/landing/content.js for the full version of this argument).
     replaces: [
-      { tool: 'Form tools', eg: 'Google Forms, Microsoft Forms', gap: 'Built to collect answers quickly. Good for MCQs, but written answers are still marked by hand, and there is no lab lock-down.' },
-      { tool: 'LMS quizzes', eg: 'Moodle, Classroom', gap: 'Built to deliver a course, with a quiz alongside. Coding, lab security and outcome reports usually arrive as plugins and spreadsheets.' },
-      { tool: 'Coding-test services', eg: 'HackerRank, HackerEarth', gap: 'Built to screen candidates for jobs, and strong at it. A semester paper has more than code in it.' },
-      { tool: 'Marking by hand', eg: 'Scripts and mark sheets', gap: 'Days of reading for each paper, and no written reason behind each mark.' },
+      { tool: 'Form tools', eg: 'Google Forms, Microsoft Forms', gap: 'Written answers are still marked by hand. No lab lock-down.' },
+      { tool: 'LMS quizzes', eg: 'Moodle, Classroom', gap: 'Coding, lab security and outcome reports usually need add-ons.' },
+      { tool: 'Coding-test services', eg: 'HackerRank, HackerEarth', gap: 'Built for hiring. A semester paper is more than code.' },
+      { tool: 'Marking by hand', eg: 'Scripts and mark sheets', gap: 'Days of reading, and no written reason behind each mark.' },
     ],
 
     inUse: 'In use at',

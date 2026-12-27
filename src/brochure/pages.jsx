@@ -49,7 +49,10 @@ export function Case() {
   return (
     <>
       <section className="br-case-top">
-        <p className="br-case-lede">{c.lede}</p>
+        <div>
+          <h2 className="br-h2">{c.title}</h2>
+          <p className="br-case-lede">{c.lede}</p>
+        </div>
         <nav className="br-contents" aria-label={BROCHURE.caseLabel}>
           <span className="br-mono br-label">{BROCHURE.caseLabel}</span>
           <ol>
@@ -64,8 +67,16 @@ export function Case() {
         </nav>
       </section>
 
+      <div className="br-points">
+        {c.points.map((p) => (
+          <div key={p.title}>
+            <h3 className="br-h3 br-h3--big">{p.title}</h3>
+            <p>{p.body}</p>
+          </div>
+        ))}
+      </div>
+
       <section className="br-replaces">
-        <span className="br-mono br-label">{c.replacesLabel}</span>
         <h2 className="br-h2">{c.replacesTitle}</h2>
         <div className="br-table">
           {c.replaces.map((r) => (
