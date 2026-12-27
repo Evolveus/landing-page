@@ -2,7 +2,7 @@
 .ts-card{ padding: 16px 18px; border-radius: 16px; background: #fff; color: #12251d; border: 1px solid #dbe3dd; }
 .ts-head{ display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; font-size: 15px; font-weight: 800; }
 .ts-head b{ font-size: 34px; font-weight: 800; font-stretch: 62%; line-height: 1; color: #056941; }
-.ts-row{ display: grid; grid-template-columns: 52px minmax(0, 1fr) 30px; align-items: center; gap: 8px; margin-top: 7px; font-size: 11.5px; }
+.ts-row{ display: grid; grid-template-columns: 52px minmax(0, 1fr) 30px; align-items: center; gap: 8px; margin-top: 7px; font-size: 12px; }
 .ts-row i{ display: block; height: 9px; border-radius: 5px; background: #10a54a; }
 .ts-row i.ts-weak{ background: #e0a23b; }
 .ts-row em{ font-style: normal; font-weight: 700; text-align: right; }
