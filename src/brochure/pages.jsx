@@ -1,6 +1,7 @@
 import { BRAND, TRUST } from "../landing/content";
 import { BROCHURE } from "./content";
 import { Ai, Doodle, Note, Opener } from "./parts";
+import TwoStudents from "../print/TwoStudents";
 
 const pad = (n) => String(n).padStart(2, "0");
 
@@ -25,23 +26,7 @@ export function Cover() {
       </h1>
       <p className="br-cover-tag">{c.tag}</p>
 
-      <figure className="br-time">
-        <div className="br-time-row">
-          <span className="br-time-v br-time-v--before">
-            <span className="br-mono">{c.before.label}</span>
-            <b>{c.before.n}<small>{c.before.unit}</small></b>
-          </span>
-          <svg className="br-time-arrow" viewBox="0 0 140 34" aria-hidden="true">
-            <path d="M4 22 C 36 10, 84 9, 130 17" />
-            <path d="M116 7 L 131 17 L 115 27" />
-          </svg>
-          <span className="br-time-v">
-            <span className="br-mono">{c.after.label}</span>
-            <b>{c.after.n}<small>{c.after.unit}</small></b>
-          </span>
-        </div>
-        <figcaption>{c.timeNote}</figcaption>
-      </figure>
+      <TwoStudents />
 
       <div className="br-cover-foot">
         <span className="br-org">

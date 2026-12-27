@@ -11,14 +11,14 @@ export const BROCHURE = {
 
   // The chapters, in order; the contents page lists them.
   chapters: [
-    { n: 'I', name: 'Setting', title: 'Questions from your own notes', page: 3 },
-    { n: 'II', name: 'Sitting', title: 'The lab keeps its own record', page: 4 },
-    { n: 'III', name: 'Marking', title: 'Three kinds of answer, one mark sheet', page: 5 },
+    { n: 'I', name: 'Setting', title: 'Questions from your own notes', page: 4 },
+    { n: 'II', name: 'Sitting', title: 'The lab keeps its own record', page: 5 },
+    { n: 'III', name: 'Marking', title: 'Three kinds of answer, one mark sheet', page: 6 },
     { n: 'IV', name: 'Reading', title: 'What the marks say about a class', page: 7 },
     { n: 'V', name: 'Running', title: 'On your servers or ours', page: 8 },
   ],
   // The one page in the contents that isn't a chapter.
-  studentsPage: 6,
+  studentsPage: 3,
 
   // Page 2: the case, with the contents.
   caseLabel: 'In this booklet',
@@ -103,15 +103,10 @@ export const BROCHURE = {
 
   cover: {
     // Catchy is allowed on print (DESIGN.md §7). Picked 2026-10-05.
-    headline: ['Every answer marked.', 'Every mark explained.'],
+    headline: ['Same score.', 'Different next steps.'],
     // Under the headline, on the cover.
-    tag: 'Exam software for universities, with AI at every step',
-    lede: "Evolveus runs a university's exams on one system, from the question bank to the report. Objective, written and coding questions sit in the same paper, and all of them come back marked, each mark with its reason. Faculty check the marks and decide when students see them.",
-
-    // Confirmed by the team, 2026-10-05.
-    before: { n: '50', unit: 'hr', label: 'By hand' },
-    after: { n: '14', unit: 'min', label: 'On Evolveus' },
-    timeNote: 'Marking 420 written papers from one mid-term.',
+    tag: 'The exam platform for universities that shows what each student should practise next.',
+    lede: "Evolveus shows what each student knows and what to practise next. It gets there by running the whole exam in one system: the question bank, the exam, grading with a reason for each mark, and reports by topic and course outcome. Faculty check the marks and decide when students see them.",
 
     replacesLabel: 'The alternatives',
     replacesTitle: 'What it replaces',
@@ -132,7 +127,7 @@ export const BROCHURE = {
 
   marking: {
     intro: 'Objective answers go by the key. Written answers and code are marked by AI against what your faculty set, and every written mark comes back with its reason.',
-    shot: { n: 'Fig. 3', label: 'A written answer, marked', src: '/product/grading-remark.webp', srcDark: '/product/grading-remark-dark.webp', alt: 'A marked descriptive answer: the question, the student response, 2 of 2 marks, and the remark explaining the mark', note: 'the reason, in words a student can read' },
+    shot: { n: 'Fig. 2', label: 'A written answer, marked', src: '/product/grading-remark.webp', srcDark: '/product/grading-remark-dark.webp', alt: 'A marked descriptive answer: the question, the student response, 2 of 2 marks, and the remark explaining the mark', note: 'the reason, in words a student can read' },
     codeLabel: 'Code',
     codeTitle: 'Passing the tests is not the whole answer',
     codeBody: 'Code runs against visible and hidden test cases, in seven languages today (more are easy to add), and the tests decide the marks. Then AI reads it for the method you asked for, such as "must use recursion". That check can only take marks away.',
@@ -183,11 +178,11 @@ export const BROCHURE = {
   // what students get back. Replaced the faculty-control page on
   // 2026-10-05 (that was pushed too hard; it is now one row in III).
   students: {
-    label: 'For students',
-    title: ['What a student', 'gets back'],
+    label: 'Personalisation',
+    title: ['Every student,', 'their own next step'],
     lede: 'Each student sees their marks question by question, with the reason behind each one, and where they stand by topic.',
     screen: { src: '/product/role-student.webp', srcDark: '/product/role-student-dark.webp', alt: "A student's insights page: overall average, quizzes attempted, participation and a score trend for each course" },
-    fig: { n: 'Fig. 6', label: 'How this attempt went', src: '/product/student-standing.webp', srcDark: '/product/student-standing-dark.webp', alt: "One student's standing: score, class average, rank, answers left blank, pacing, and marks by Bloom's level against the class" },
+    fig: { n: 'Fig. 1', label: 'How this attempt went', src: '/product/student-standing.webp', srcDark: '/product/student-standing-dark.webp', alt: "One student's standing: score, class average, rank, answers left blank, pacing, and marks by Bloom's level against the class" },
     items: [
       { title: 'Feedback on every answer', body: 'The mark and the written reason for each question, once results are out.' },
       { title: 'Where they stand', body: "Score, class average and rank, with marks by Bloom's level set against the class." },
@@ -198,7 +193,7 @@ export const BROCHURE = {
 
   results: {
     intro: 'Marks come back by question, topic and course outcome, for one class or across sections, so a head of department can see which topic needs time next.',
-    fig: { n: 'Fig. 7', label: 'How the class performed', src: '/product/cohort-results.webp', srcDark: '/product/cohort-results-dark.webp', alt: 'Class results: mean, spread, range, students below average, and a histogram of scores in ten-point bands' },
+    fig: { n: 'Fig. 3', label: 'How the class performed', src: '/product/cohort-results.webp', srcDark: '/product/cohort-results-dark.webp', alt: 'Class results: mean, spread, range, students below average, and a histogram of scores in ten-point bands' },
     items: [
       { title: 'The class at a glance', body: 'Mean, median and the spread of scores, with the students to follow up and why: well below the average, answers left blank, or finished unusually fast.' },
       { title: 'Topic mastery', body: "By topic and course outcome, across sections and semesters. Bloom's level and CO are on every question, so reports add up by outcome. All of it exports to Excel." },

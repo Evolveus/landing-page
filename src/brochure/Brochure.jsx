@@ -5,7 +5,7 @@ import { Case, Cover, Marking, Reading, Running, Setting, Sitting, Students } fr
 import "./brochure.css";
 
 /* The A4 brochure: an eight-page booklet in five chapters, between a
-   cover, the case, a page for students and the offer. What goes on
+   cover, the case, a page on each student's next step and the offer. What goes on
    which page is in docs/evolveus-context.md §6; the print rules are
    DESIGN.md §8.
 
@@ -25,10 +25,10 @@ const DOC_TITLE = { light: BROCHURE.title, dark: BROCHURE.titleDark };
 const PAGES = [
   { Page: Cover, panel: true },
   { Page: Case, where: "The case" },
+  { Page: Students, panel: true },
   { Page: Setting, where: "Chapter I · Setting" },
   { Page: Sitting, where: "Chapter II · Sitting" },
   { Page: Marking, where: "Chapter III · Marking" },
-  { Page: Students, panel: true },
   { Page: Reading, where: "Chapter IV · Reading" },
   { Page: Running, where: "Chapter V · Running" },
 ];

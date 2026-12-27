@@ -222,7 +222,15 @@
 /* ── Cover ────────────────────────────────────────────── */
 .br-cover{ flex: 1; display: flex; flex-direction: column; }
 .br-cover ~ .br-foot{ display: none; }
-.br-cover .br-h1{ margin-top: 92px; }
+.br-cover .br-h1{ margin-top: 76px; }
+.br-panel:has(.br-cover) .br-brand{ font-size: 30px; }
+.br-panel:has(.br-cover) .br-brand img{ height: 40px; }
+.br-cover .br-h1{ margin-top: 132px; font-size: 90px; }
+.br-sheet .br-cover .br-cover-tag{ font-size: 21px; }
+.br-cover .ts{ margin-top: auto; }
+.br-cover .ts-card{ padding: 26px 24px; }
+.br-cover .ts-row{ margin-top: 17px; font-size: 13px; grid-template-columns: 58px minmax(0, 1fr) 34px; }
+.br-cover .ts-next{ margin-top: 22px; font-size: 14px; }
 .br-h1-second{ position: relative; color: var(--brand); }
 .br-underline{
   position: absolute;
@@ -238,23 +246,6 @@
   line-height: 1.4;
   color: var(--ink-70);
 }
-
-.br-sheet .br-time{ margin-top: auto; padding-top: 22px; border-top: 1px solid var(--rule); }
-.br-time-row{ display: flex; align-items: flex-end; gap: 22px; }
-.br-time-v{ display: flex; flex-direction: column; gap: 6px; }
-.br-time-v b{
-  font-size: 76px;
-  font-weight: 700;
-  font-stretch: 112%;
-  line-height: 0.92;
-  letter-spacing: -0.04em;
-  color: var(--brand);
-}
-.br-time-v small{ margin-left: 5px; font-size: 26px; letter-spacing: -0.01em; }
-.br-time-v--before b{ color: var(--ink-45); }
-.br-time-arrow{ width: 140px; height: 34px; margin-bottom: 20px; overflow: visible; }
-.br-time-arrow path{ stroke-width: 1.9; }
-.br-sheet .br-time figcaption{ margin-top: 12px; font-size: 12.5px; color: var(--ink-70); }
 
 .br-cover-foot{
   display: flex; align-items: center; justify-content: space-between;
@@ -296,10 +287,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) 200px;
   gap: 26px;
-  margin-left: -14mm;
 }
 .br-bleed img{ display: block; width: 100%; height: auto; }
-.br-cap{ display: block; padding: 8px 0 0 14mm; font-size: 8.5px; }
+.br-cap{ display: block; padding: 8px 0 0; font-size: 8.5px; }
 .br-show-side{ display: flex; flex-direction: column; padding-top: 6px; }
 .br-show-side .br-label{ color: var(--brand); }
 .br-note--shot{ margin-top: auto; margin-bottom: 64px; margin-left: -36px; }
@@ -605,8 +595,6 @@
 /* ── Chapter IV: reading ──────────────────────────────── */
 .br-show--right{
   grid-template-columns: 200px minmax(0, 1fr);
-  margin-left: 0;
-  margin-right: -14mm;
   padding-top: 26px;
 }
 .br-show--right .br-cap{ padding-left: 0; }
