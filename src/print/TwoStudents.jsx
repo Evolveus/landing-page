@@ -3,7 +3,7 @@ import "./two-students.css";
 /* Personalisation in one picture: two students, one score, two different
    next steps (deck slide 11). Made-up figures, so it says "Example". */
 const STUDENTS = [
-  { name: "Student A", topics: [["Trees", 90], ["Graphs", 40], ["Sorting", 86]] },
+  { name: "Student A", topics: [["Trees", 90], ["Graphs", 40], ["Sorting", 85]] },
   { name: "Student B", topics: [["Trees", 45], ["Graphs", 91], ["Sorting", 80]] },
 ];
 
