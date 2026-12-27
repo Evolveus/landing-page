@@ -11,4 +11,7 @@ body.is-deck { display: block; margin: 0; padding: 0; background: #08190f; }
 .dk-bar button:hover:not(:disabled), .dk-bar a:hover { border-color: #3ddc97; color: #fff; }
 .dk-bar button:disabled { opacity: .4; cursor: default; }
 
+.dk-turn { display: none; margin: 0; padding: 0 12px 8px; text-align: center; font: 13px/1.4 system-ui, sans-serif; }
+@media (orientation: portrait) and (max-width: 600px) { .dk-turn { display: block; } }
+
 @media (max-width: 480px) { .dk-bar { flex-wrap: wrap; justify-content: center; } }

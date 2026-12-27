@@ -67,6 +67,13 @@ export default function PresentationPage({ onHome }) {
     return () => window.removeEventListener("keydown", press);
   }, []);
 
+  // Follow a slide number typed into the address.
+  useEffect(() => {
+    const follow = () => setCurrent(fromHash());
+    window.addEventListener("hashchange", follow);
+    return () => window.removeEventListener("hashchange", follow);
+  }, []);
+
   // Drop the slide number from the address on the way out.
   const leave = () => {
     window.history.replaceState({}, "", window.location.pathname);
@@ -78,14 +85,21 @@ export default function PresentationPage({ onHome }) {
       <main
         className="dk-stage"
         onClick={(e) => go(e.clientX < window.innerWidth / 3 ? -1 : 1)}
-        onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
+        onTouchStart={(e) => {
+          // A pinch, or a drag on a zoomed-in slide, is not a swipe.
+          const zoomed = e.touches.length > 1 || window.visualViewport?.scale > 1;
+          touch.current = zoomed ? null : e.touches[0].clientX;
+        }}
         onTouchEnd={(e) => {
+          if (touch.current === null) return;
           const dx = e.changedTouches[0].clientX - touch.current;
           if (Math.abs(dx) > 50) { e.preventDefault(); go(dx < 0 ? 1 : -1); }
         }}
       >
         <img src={src(current)} alt={SLIDES[current]} aria-live="polite" />
       </main>
+
+      <p className="dk-turn">Turn your phone sideways for a bigger slide.</p>
 
       <nav className="dk-bar" aria-label="Deck controls">
         <button onClick={leave}>← evolveus.in</button>
