@@ -106,7 +106,7 @@ export const BROCHURE = {
     headline: ['Same score.', 'Different next steps.'],
     // Under the headline, on the cover.
     tag: 'The exam platform for universities that shows what each student should practise next.',
-    lede: "Evolveus shows what each student knows and what to practise next. It gets there by running the whole exam in one system: the question bank, the exam, grading with a reason for each mark, and reports by topic and course outcome. Faculty check the marks and decide when students see them.",
+    lede: "Evolveus shows what each student knows and what to practise next. It gets there by running the whole exam in one system: the question bank, the exam, grading with a reason for each mark, and reports by topic and course outcome. Evo, the AI inside, drafts questions and suggests marks; faculty check them and decide when students see them.",
 
     replacesLabel: 'The alternatives',
     replacesTitle: 'What it replaces',
@@ -126,13 +126,13 @@ export const BROCHURE = {
   },
 
   marking: {
-    intro: 'Objective answers go by the key. Written answers and code are marked by AI against what your faculty set, and every written mark comes back with its reason.',
+    intro: 'Objective answers go by the key. Written answers and code are marked by Evo, the AI inside, against what your faculty set, and every written mark comes back with its reason.',
     shot: { n: 'Fig. 2', label: 'A written answer, marked', src: '/product/grading-remark.webp', srcDark: '/product/grading-remark-dark.webp', alt: 'A marked descriptive answer: the question, the student response, 2 of 2 marks, and the remark explaining the mark', note: 'the reason, in words a student can read' },
     codeLabel: 'Code',
     codeTitle: 'Passing the tests is not the whole answer',
     codeBody: 'Code runs against visible and hidden test cases, in seven languages today (more are easy to add), and the tests decide the marks. Then AI reads it for the method you asked for, such as "must use recursion". That check can only take marks away.',
     kinds: [
-      { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and fill in the blank, marked by the key as soon as the exam closes. Negative and part marks where you set them.' },
+      { n: '01', title: 'Objective', body: 'MCQ, true/false, matching and fill in the blank, marked as soon as the exam closes. Evo can accept synonyms and small typos in blanks. Negative and part marks where you set them.' },
       { n: '02', title: 'Written', ai: true, body: 'Marked by AI against your model answer, keywords and rubric, with a short reason for every mark. You tell it how strict to be.' },
       { n: '03', title: 'Code', ai: true, body: 'Run in the browser against visible and hidden test cases, in seven or more languages. Then AI checks the answer uses the method you asked for.' },
     ],
@@ -181,7 +181,7 @@ export const BROCHURE = {
     label: 'Personalisation',
     title: ['Every student,', 'their own next step'],
     lede: 'Each student sees their marks question by question, with the reason behind each one, and where they stand by topic.',
-    screen: { src: '/product/role-student.webp', srcDark: '/product/role-student-dark.webp', alt: "A student's insights page: overall average, quizzes attempted, participation and a score trend for each course" },
+    screen: { src: '/product/student-trend-dark.webp', alt: "A student's score trend, one line for each course" },
     fig: { n: 'Fig. 1', label: 'How this attempt went', src: '/product/student-standing.webp', srcDark: '/product/student-standing-dark.webp', alt: "One student's standing: score, class average, rank, answers left blank, pacing, and marks by Bloom's level against the class" },
     items: [
       { title: 'Feedback on every answer', body: 'The mark and the written reason for each question, once results are out.' },

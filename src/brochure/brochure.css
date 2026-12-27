@@ -307,8 +307,7 @@
 .br-say-title span{ display: block; }
 .br-say-title span + span{ color: var(--brand); }
 .br-sheet .br-say-lede{ margin-top: 22px; max-width: 44ch; font-size: 15px; line-height: 1.45; }
-/* Takes whatever height is left between the lede and the list. */
-.br-stu-screen{ flex: 1 1 0; min-height: 0; width: 100%; margin: 24px 0; object-fit: cover; object-position: top; border-radius: 6px; }
+.br-stu-screen{ display: block; width: 100%; height: auto; margin-top: 30px; border-radius: 6px; }
 .br-stu-body{
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
@@ -714,3 +713,9 @@
 /* A QR code needs dark modules on light, so on the panel it gets a tile. */
 .br-qr{ display: block; padding: 5px; background: #fff; border-radius: 3px; }
 .br-qr img{ display: block; width: 66px; height: 66px; }
+
+/* Spare height is shared between a page's blocks (and the foot's own auto
+   margin), so it never pools in one band above the footer. */
+.br-replaces, .br-set, .br-stats, .br-sit, .br-show--right, .br-rep{ margin-top: auto; }
+.br-drafts li{ padding: 13px 0; }
+.br-tr{ padding: 14px 0; }
