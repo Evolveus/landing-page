@@ -84,7 +84,7 @@ a place to write exams.
 | Question tags | Topic, difficulty, Bloom's level, course outcome CO1 to CO8, marks | Product docs |
 | Violation kinds logged | 10 (the site says "ten kinds") | Product; list in §4.3 |
 | Questions from one PDF | Up to 50 per run, PDF up to 25 MB | Product docs |
-| One mid-term's marking | 420 written papers: about 50 hours by hand, 14 minutes on Evolveus | Team, confirmed 2026-10-05. Used on the brochure cover |
+| One mid-term's marking | 420 written papers: about 50 hours by hand, 14 minutes on Evolveus | Team, confirmed 2026-10-05. Not on any piece now |
 
 A faculty quote, confirmed by the team on 2026-10-05, may be used
 attributed to "Faculty member, School of AI, Amrita Vishwa Vidyapeetham":
@@ -293,18 +293,14 @@ don't.
 | Home | Cold visitor or a link we sent; about a minute | One exam, start to finish, with AI inside the steps | Walkthrough offer |
 | /product | Someone already interested | Everything, in detail, with real screens | Walkthrough offer |
 | /compare | "Why not what we have?" | The alternatives, honestly | Walkthrough offer |
-| Flyer (1 page A4) | Handed over or emailed; a few seconds | The whole paper marked (MCQ, written, code), by AI, faculty approve | Offer + QR code |
-| Brochure (8-page A4 booklet) | Dean takes it away, passes to HoDs and IT; ten minutes | The case: what it replaces, AI at each stage, safeguards, a page for IT | Offer |
+| Flyer (1 page A4) | Handed over or emailed; a few seconds | Each student's next step (two students, same score), then the whole platform | Offer + QR code |
+| Brochure (8-page A4 booklet) | Dean takes it away, passes to HoDs and IT; ten minutes | Each student's next step, then the case: what it replaces, AI at each stage, safeguards, a page for IT | Offer |
 | Deck | A room, presented in person; half an hour | The questions an exam office asks, in the order an exam raises them, each with a short answer and evidence, including what it does not do | "Send us a paper" |
-
-Flyer range line (added 2026-10-05): one mono line teasing high-value
-features the flyer doesn't cover, "Plus: Class insights after each exam ·
-Topic mastery by section · Locked lab exams · Bloom's and CO tags".
 
 Brochure pages (8, decided 2026-10-05; the 4-page limit was dropped to
 give it room for character): (1) cover, (2) the case, with contents, what
-it replaces and the figures, (3) I Setting, (4) II Sitting, (5) III
-Marking, (6) for students, (7) IV Reading, (8) V Running (for
+it replaces and the figures, (3) Personalisation, (4) I Setting, (5) II
+Sitting, (6) III Marking, (7) IV Reading, (8) V Running (for
 IT), closing on the quote and the offer.
 
 Faculty control (approve, change, re-mark) is said once on the cover's
@@ -361,7 +357,7 @@ existing steps, layout unchanged), then deck.
 - Print pieces use copy of their own, not lines lifted from the home
   page.
 - Print headlines may be catchy (decided 2026-10-05): short, bold, true
-  only of us. Flyer: "Exams marked by AI. Approved by you." Still no
+  only of us. Flyer and brochure: "Same score. Different next steps." Still no
   "AI-powered", "AI-driven", "next-gen". Site headlines stay plain.
 - Visual rules are in `DESIGN.md`.
 

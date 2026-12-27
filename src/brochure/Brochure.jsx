@@ -10,8 +10,7 @@ import "./brochure.css";
    DESIGN.md §8.
 
    Its character is pacing, where the flyer's is one annotated card:
-   forest-panel pages against quiet paper ones, chapter numerals drawn
-   huge, real screens printed large and running off the page edge, and
+   forest-panel pages against quiet paper ones, Evo at each chapter, real screens printed large and running off the page edge, and
    a little pencil.
 
    Light for paper, dark for screens. Shown in the shared print viewer

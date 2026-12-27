@@ -134,7 +134,7 @@ Full rules in `docs/evolveus-context.md` §5. The short version:
   verbs ending on a clever line.
 - On print (flyer, brochure cover, deck title): the headline may be catchy,
   because it gets a few seconds. Catchy means short, bold and true only of
-  us, like the flyer's "Exams marked by AI. Approved by you." Generic
+  us, like the flyer's "Same score. Different next steps." Generic
   hype is still out: "AI-powered", "AI-driven", "next-gen",
   "reimagined".
 - No em dashes, no "not X, but Y", no stock words (seamless, robust,
@@ -155,7 +155,7 @@ The web rules carry over with these changes.
   page's opening, "In use at" band and digit-grid figures shrunk onto a
   page read as repetitive. Each piece leads with what
   `docs/evolveus-context.md` §6 gives it. The pencil (notes in the margin
-  of a real screen, a few faint doodles) is the print pieces' signature
+  of a real screen, a few faint doodles) is the brochure's signature
   more than the bubble.
 - **Light for paper, dark for screens.** The light version is the one to
   print. A dark version (the site's dark tokens with solid lines) is for
@@ -176,9 +176,9 @@ The web rules carry over with these changes.
   screen may run off one edge if only its outer margin is lost; text,
   logos, folios and the QR code always stay 14mm inside.
 - **The booklet's own idea** (the brochure): pacing. Forest panel pages
-  between paper ones, chapter numerals (I to V) drawn huge in outline,
+  between paper ones, Evo opening each chapter,
   real screens printed large, and one pencil mark a page. The flyer's
-  idea is one annotated card; the booklet doesn't repeat it.
+  idea is the two-students picture under a big headline.
 - **Paper colour.** Use `#ffffff` for the page so the printer lays no tint;
   `--paper-2` stays for insets.
 - **Export through the browser's print to PDF** (`window.print()` with
