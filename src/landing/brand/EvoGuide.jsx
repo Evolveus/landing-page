@@ -2,7 +2,7 @@ import { useState } from 'react';
 import './evo-guide.css';
 
 const examples = [
-  ['Understands', 'Two 72s. Two different next steps.', 'Asha could teach graphs to Rohan. He could help her trace a recursive call. Both averaged 72 across four equally weighted topics.'],
+  ['Understands', 'Asha and Rohan both scored 72.', 'Asha could teach graphs to Rohan. He could help her trace a recursive call. The average covers four equally weighted topics.'],
   ['Creates', 'Start with your lecture notes.', 'Evo drafts questions and tags the topic and difficulty. You decide which questions make the paper.', 'Draft question', 'How many comparisons might binary search need for 1,024 sorted items?'],
   ['Examines', 'Ask why an answer works.', 'In the follow-up beta, Evo can ask a student to explain the assumption behind an answer.', 'Student · I’d use binary search.', 'Evo · What if the list isn’t sorted?'],
   ['Grades', 'Show the reasoning behind a mark.', 'Evo suggests a mark and a remark against your rubric. Faculty review the answer and decide the final mark.', 'Suggested mark · 3 / 4', 'Correct algorithm and complexity. The answer leaves out the requirement for sorted input.'],

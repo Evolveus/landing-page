@@ -19,11 +19,11 @@ const PAGES = {
   "/": {
     title: "Evolveus: online exams for universities",
     description:
-      "Evolveus is an exam platform for universities: setting the paper, running the exam, marking it and reporting on it, in one system.",
+      "Evolveus shows each student what to practise next: an exam platform for universities that runs the paper, the exam, marking and reports in one system.",
   },
   "/product": {
     title: "Product · Evolveus",
-    description: "How Evolveus handles each step of a university exam, end to end.",
+    description: "How each step of a university exam in Evolveus leads to every student's next step.",
   },
   "/compare": {
     title: "Compare · Evolveus",

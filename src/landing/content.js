@@ -41,7 +41,7 @@ export const BRAND_NAV = [
 export const PRODUCT_PAGE = {
   eyebrow: 'Product',
   title: 'How Evolveus works',
-  sub: 'Every part of an exam in detail, in the order it runs. For the short version, see',
+  sub: 'Each student’s next step comes out of the whole exam. Here is every part of it, in the order it runs. For the short version, see',
   walk: 'the walkthrough on the home page',
 };
 
@@ -517,7 +517,7 @@ export const BRAND_LOGO = {
 export const COMPARE_HERO = {
   eyebrow: 'How Evolveus compares',
   headline: 'What are you comparing it against?',
-  sub: 'Most colleges are not choosing between two exam platforms. They are deciding whether the tools already on campus, such as a form, the LMS or a coding-test service, are enough to run a real exam. This page tries to answer that honestly.',
+  sub: 'Most colleges are not choosing between two exam platforms. They are deciding whether the tools already on campus, such as a form, the LMS or a coding-test service, are enough to run a real exam and show each student what to practise next. This page tries to answer that honestly.',
   note: 'Including the cases where the answer is no, and you should keep what you have.',
 };
 
@@ -721,7 +721,7 @@ export const COMPARE_CTA = {
 export const ABOUT_PAGE = {
   eyebrow: 'About',
   title: 'About Evolveus',
-  lede: 'Evolveus is an exam platform for universities: setting the paper, running the exam, marking it and reporting on it, in one system. It is in use at the School of AI, Amrita Vishwa Vidyapeetham, Coimbatore.',
+  lede: 'Evolveus shows each student what to practise next. It is an exam platform for universities: setting the paper, running the exam, marking it and reporting on it, in one system. It is in use at the School of AI, Amrita Vishwa Vidyapeetham, Coimbatore.',
   covers: {
     kicker: 'What it covers',
     title: 'Everything one exam needs',

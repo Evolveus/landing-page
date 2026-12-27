@@ -700,3 +700,7 @@
 .hp-orbit-graph .hp-graph-links path { stroke: var(--brand); stroke-opacity: .45; stroke-width: 1.2; stroke-linecap: round; }
 .hp-orbit-graph circle { fill: var(--brand); stroke: var(--card); stroke-width: 2; }
 .hp-orbit-graph circle:first-of-type { filter: drop-shadow(0 0 6px var(--brand)); }
+
+/* The partner logo is one dark colour, so it is drawn white in the dark theme. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hp-trust img { filter: brightness(0) invert(1); opacity: .9; } }
+:root[data-theme="dark"] .hp-trust img { filter: brightness(0) invert(1); opacity: .9; }
