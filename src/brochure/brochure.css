@@ -310,7 +310,7 @@
 .br-say-title span{ display: block; }
 .br-say-title span + span{ color: var(--brand); }
 .br-sheet .br-say-lede{ margin-top: 20px; font-size: 17px; line-height: 1.45; }
-.br-stu-screen{ display: block; width: 100%; height: auto; margin: 22px 0; border-radius: 6px; }
+.br-stu-screen{ display: block; width: 100%; height: auto; margin: auto 0 22px; border-radius: 6px; }
 .br-stu-body{
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
