@@ -129,7 +129,7 @@ export const BROCHURE = {
   },
 
   marking: {
-    intro: 'Objective answers by key. Written answers and code by Evo, against what you set.',
+    intro: 'Objective answers by key, code by test cases, written answers by Evo.',
     shot: { n: 'Fig. 2', label: 'A written answer, marked', src: '/product/grading-remark.webp', srcDark: '/product/grading-remark-dark.webp', alt: 'A marked descriptive answer: the question, the student response, 2 of 2 marks, and the remark explaining the mark', note: 'the reason, in words a student can read' },
     codeLabel: 'Code',
     codeTitle: 'Passing the tests is not the whole answer',
