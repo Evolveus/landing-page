@@ -66,7 +66,7 @@ export const BROCHURE = {
   sitting: {
     intro: 'You set where the exam opens. Each attempt keeps its own log.',
     controls: [
-      { title: 'Locked to the lab', body: 'Lab network only, in Safe Exam Browser or the Evolveus kiosk.' },
+      { title: 'Lock it down', body: 'Lab network, Safe Exam Browser or Evolveus kiosk, if you choose.' },
       { title: 'Full screen held', body: 'Leaving it is logged and pauses the exam.' },
       { title: 'Shuffled', body: 'A different order for each student.' },
       { title: 'Saved as they go', body: 'Survives a refresh. Submits at time-up.' },
