@@ -23,7 +23,7 @@ const GRAPHS = [
     t('Tree traversal', 'Students who master recursion score 23% higher on traversal questions.', '9 questions', 'CO3 · Analyze', '64% mastery'),
     t('Call stack', 'Canvas questions let students draw the stack as it grows and unwinds.', '4 canvas questions', 'CO1 · Understand', '71% mastery'),
     t('Memoization', 'Conversational questions ask students to explain why caching helps.', '5 questions', 'CO4 · Evaluate', '39% mastery'),
-    t('Merge sort', 'Coding questions run against hidden test cases in four languages.', '7 coding questions', 'CO3 · Apply', '62% mastery'),
+    t('Merge sort', 'Coding questions run against hidden test cases in seven languages.', '7 coding questions', 'CO3 · Apply', '62% mastery'),
     t('Divide & conquer', 'The pattern linking recursion to sorting and searching. A good topic to reteach.', '8 questions', 'CO3 · Analyze', 'Suggested focus'),
   ] },
   { field: 'Biology', unit: 'Cellular respiration', topics: [
@@ -113,7 +113,8 @@ function KnowledgeGraph() {
 }
 
 const ORBIT_LABELS = ['Class analytics', 'Language support', 'Descriptive evaluation', 'Canvas & conversation', 'Evo Assists', 'Safe Exam Browser', 'Scale & low latency', 'Knowledge connections', 'Shared question bank', 'Questions from your notes', 'Learning outcomes', 'Faculty review'];
-const ORBIT_ICONS = ['▥', '{ }', '✓', '◇', '✳', '▣', '↗', '⌘', '▤', '✦', '◎', '✓'];
+const EVO_ICON = <img className="evo-mini" src="/evo/evo-flat.svg" alt="" />;
+const ORBIT_ICONS = ['▥', '{ }', '✓', '◇', EVO_ICON, '▣', '↗', '⌘', '▤', '✦', '◎', '✓'];
 
 function OrbitVisual({ index }) {
   switch (index) {
@@ -225,7 +226,7 @@ export function AssessmentHero() {
     <div className="hp-hero-heading">
       <Rv as="h1" delay={60}><span>Exams you can trust.</span><span className="hp-headline-accent">Results you can act on.</span></Rv>
       <p className="evo-intro">Run university exams in Evolveus. Evo helps faculty set questions, review answers and see what each student needs to practise.</p>
-      <Rv className="hp-actions" delay={160}><a className="hp-primary-cta" href="#contact">Book a walkthrough <span><Icon name="arrowRight" size={17} /></span></a><a className="hp-secondary-cta" href="#evo">Meet Evo <Icon name="arrowDown" size={14} /></a></Rv>
+      <Rv className="hp-actions" delay={160}><a className="hp-primary-cta" href="#contact">Book a walkthrough <span><Icon name="arrowRight" size={17} /></span></a><a className="hp-secondary-cta" href="#evo"><img className="evo-mini" src="/evo/evo-flat.svg" alt="" />Meet Evo <Icon name="arrowDown" size={14} /></a></Rv>
     </div>
     <Rv className="hp-showcase-reveal" delay={240}><FeatureCarousel /></Rv>
     <Rv className="hp-trust" delay={300}><span>Built for ambitious classrooms.</span><span className="hp-trust-divider" /><span>In use at</span><img src={TRUST.logo} alt={TRUST.org} /></Rv>
@@ -237,8 +238,8 @@ const FEATURES = [
   { id: 'written', n: '02', title: 'Go beyond the right answer.', body: 'Evaluate descriptive responses against your model answer and rubric, with clear remarks and faculty control over the final marks.', type: 'wide', visual: <div className="hf-paper"><div className="hf-paper-head"><span>Descriptive response</span><b>Reviewed ✓</b></div><p>A good explanation connects the concept to its application, showing <mark>why the approach works</mark> as well as how.</p><div className="hf-rubric"><span>Concept clarity <b>✓</b></span><span>Reasoning <b>✓</b></span><span>Application <b>✓</b></span></div><div className="hf-feedback">↳ Feedback grounded in your marking criteria.</div></div> },
   { id: 'analytics', n: '03', title: 'See the learning behind the marks.', body: 'Turn responses into useful analytics. Explore performance, find topic gaps, and decide what to teach next.', visual: <div className="hf-analytics"><div><span>Performance overview</span><span>By topic ↗</span></div><div className="hf-bars">{[42, 65, 51, 83, 60, 94, 76, 88].map((h, i) => <i key={i} style={{ height: `${h}%` }} />)}</div><footer>From individual answers to the whole class</footer></div> },
   { id: 'formats', n: '04', title: 'Make room for different minds.', body: 'In beta, students can sketch an idea or explain their thinking through follow-up questions.', visual: <div className="hf-formats"><span className="hf-canvas"><svg viewBox="0 0 180 90" fill="none" aria-hidden="true"><rect x="12" y="24" width="52" height="40" rx="5" /><path d="M65 44h44m-8-7 8 7-8 7" /><circle cx="141" cy="44" r="24" /><path d="m30 45 8 8 13-18m81 9 7 7 13-17" /></svg><small>Draw it out</small></span><span className="hf-conversation"><i>Walk me through your approach.</i><i>Let’s start with the first step…</i><small>Talk it through</small></span></div> },
-  { id: 'assistant', n: '05', title: 'Ask Evo about your class.', body: 'Ask about results or live progress. Evo only sees what you can see and asks you to confirm changes.', visual: <div className="hf-assistant"><span className="hf-chat-question">Where does my class need help?</span><span className="hf-chat-answer"><b>✳ Evo Assists</b>Section B · Sample results<br />Trees 81% · Graphs 48%</span><div className="hf-command"><span>Ask Evo…</span><b>↵</b></div></div> },
-  { id: 'seb', n: '06', title: 'Keep the focus on the exam.', body: 'Safe Exam Browser integration helps create a controlled assessment environment, with the tools students need to stay focused.', type: 'compact', visual: <div className="hf-seb"><span className="hf-lock">▣</span><div><b>Safe Exam Browser</b><span><i /> A focused exam environment</span></div><span className="hf-seb-check">✓</span></div> },
+  { id: 'assistant', n: '05', title: 'Ask Evo about your class.', body: 'Ask about results or live progress. Evo only sees what you can see and asks you to confirm changes.', visual: <div className="hf-assistant"><span className="hf-chat-question">Where does my class need help?</span><span className="hf-chat-answer"><b>{EVO_ICON} Evo Assists</b>Section B · Sample results<br />Trees 81% · Graphs 48%</span><div className="hf-command"><span>Ask Evo…</span><b>↵</b></div></div> },
+  { id: 'seb', n: '06', title: 'Keep the focus on the exam.', body: 'Safe Exam Browser or the Evolveus kiosk gives a controlled assessment environment, with the tools students need to stay focused.', type: 'compact', visual: <div className="hf-seb"><span className="hf-lock">▣</span><div><b>Safe Exam Browser or kiosk</b><span><i /> A focused exam environment</span></div><span className="hf-seb-check">✓</span></div> },
   { id: 'scale', n: '07', title: 'Big cohorts. A responsive experience.', body: 'Built for scalability and low latency, so assessments keep moving as more students join.', type: 'compact', visual: <div className="hf-scale"><span className="hf-scale-pulse" aria-hidden="true">{[15, 15, 35, 70, 30, 15, 15, 15, 35, 70, 30, 15, 15, 15, 35, 70, 30, 15].map((h, i) => <i key={i} style={{ height: `${h}%` }} />)}</span><span>Built to keep up <b>↗</b></span></div> },
 ];
 

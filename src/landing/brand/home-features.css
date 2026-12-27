@@ -220,6 +220,7 @@
 .hp-satellite { position: absolute; border-radius: 12px; background: var(--card); box-shadow: 0 14px 35px -24px color-mix(in srgb, var(--brand-deep) 40%, transparent), inset 0 1px 0 #ffffff12; border: 1px solid color-mix(in srgb, var(--brand) 14%, transparent); padding: 17px; z-index: 1; animation: hp-float 7s var(--hp-ease) infinite alternate; }
 .hp-small-label { display: flex; align-items: center; gap: 9px; font-size: 10px; font-weight: 500; }
 .hp-small-label > span { color: var(--brand); }
+.evo-mini { width: 18px; height: 18px; vertical-align: -4px; }
 .hp-satellite--languages { left: 1%; top: 55px; width: 237px; transform: rotate(-5deg); }
 .hp-language-tiles { display: flex; gap: 7px; margin: 18px 0; }
 .hp-language-tiles > span { width: 40px; height: 39px; display: grid; place-items: center; border-radius: 9px; background: var(--brand-wash); color: var(--brand); font: 12px var(--mono); box-shadow: inset 0 1px 0 var(--rule-soft); }

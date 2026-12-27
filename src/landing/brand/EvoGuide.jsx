@@ -10,6 +10,9 @@ const examples = [
   ['Assists', 'Make a change in plain words.', 'Ask Evo to extend an exam for one student. Check the proposal before you confirm it.', 'Extend Kavya’s time by ten minutes.', 'Proposed change · Mid-term · Kavya · +10 minutes. Awaiting faculty confirmation.'],
 ];
 
+// One pose per example, same order.
+const poses = ['evo', 'evo-thinking', 'evo-asking', 'evo', 'evo-happy', 'evo-listening'];
+
 export default function EvoGuide() {
   const [index, setIndex] = useState(0);
   const [, title, description, label, result] = examples[index];
@@ -23,6 +26,7 @@ export default function EvoGuide() {
           ))}
         </div>
         <div className="evo-example" aria-live="polite">
+          <img className="evo-figure" src={`/evo/${poses[index]}.svg`} alt="" width="240" height="240" />
           <div>
             <h2>{title}</h2>
             <p>{description}</p>

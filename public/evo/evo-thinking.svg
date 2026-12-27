@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Evo, thinking">
+  <title>Evo, thinking</title>
+  <defs><radialGradient id="body" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#35c56d"/><stop offset=".38" stop-color="#10a54a"/><stop offset="1" stop-color="#056941"/></radialGradient><radialGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset=".45" stop-color="#fff" stop-opacity="0.51"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="120" cy="120" r="100" fill="url(#body)"/>
+  <ellipse cx="78" cy="62" rx="24" ry="14" transform="rotate(-38 78 62)" fill="url(#shine)"/>
+  <path d="M196.2 76A88 88 0 0 1 207.7 112.3" fill="none" stroke="#fff" stroke-opacity="0.4" stroke-width="3" stroke-linecap="round"/>
+  <g id="eyes" fill="#12251d"><rect x="100.47" y="69.97" width="20.87" height="33.98" rx="10.44"/><rect x="157.9" y="69.97" width="18.26" height="33.98" rx="9.13"/></g>
+  <g fill="#10a54a"><circle cx="199" cy="41" r="5"/><circle cx="212" cy="27" r="7"/><circle cx="228" cy="12" r="9"/></g>
+</svg>
