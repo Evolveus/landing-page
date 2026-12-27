@@ -224,8 +224,8 @@ function FeatureCarousel() {
 export function AssessmentHero() {
   return <header className="hp-hero" id="top"><NetworkTexture variant="hero" /><div className="rg-wrap">
     <div className="hp-hero-heading">
-      <Rv as="h1" delay={60}><span>Exams you can trust.</span><span className="hp-headline-accent">Results you can act on.</span></Rv>
-      <p className="evo-intro">Run university exams in Evolveus. Evo helps faculty set questions, review answers and see what each student needs to practise.</p>
+      <Rv as="h1" delay={60}><span>Same score.</span><span className="hp-headline-accent">Different next steps.</span></Rv>
+      <p className="evo-intro">Evolveus shows what each student needs to practise next, and runs the university exam that finds out. Evo helps faculty set questions and review answers.</p>
       <Rv className="hp-actions" delay={160}><a className="hp-primary-cta" href="#contact">Book a walkthrough <span><Icon name="arrowRight" size={17} /></span></a><a className="hp-secondary-cta" href="#evo"><img className="evo-mini" src="/evo/evo-flat.svg" alt="" />Meet Evo <Icon name="arrowDown" size={14} /></a></Rv>
     </div>
     <Rv className="hp-showcase-reveal" delay={240}><FeatureCarousel /></Rv>

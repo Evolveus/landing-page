@@ -9,6 +9,10 @@ user docs in `content/docs/` and its commit history), the staging
 database, and Q&As with the team on 2026-10-02 and 2026-10-05. Product
 checked at commit `41025cf2` (2026-10-03).
 
+**Lead with personalisation** (team, 2026-12-27): every piece says first what
+each student knows and should practise next. Setting, running and marking
+exams come after it.
+
 Keep it current. When a fact changes, change it here first, then in
 `src/landing/content.js` and the print pieces.
 
