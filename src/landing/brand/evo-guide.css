@@ -1,22 +1,134 @@
-.evo-intro { max-width: 56ch; margin-top: 1.25rem; color: var(--ink-70); font-size: clamp(16px, 1.35vw, 21px); line-height: 1.55; }
-.evo-guide { scroll-margin-top: 75px; padding: clamp(36px, 6vw, 96px) 0; background: #092e22; color: #fff; }
-.evo-guide .hf-eyebrow, .evo-guide a, .evo-guide tfoot { color: #9de7bc; }
-.evo-choices { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 40px; }
-.evo-choices button { color: inherit; background: transparent; border: 1px solid #ffffff55; border-radius: 24px; padding: 12px 16px; font: inherit; cursor: pointer; }
-.evo-choices button:hover, .evo-choices button[aria-pressed=true] { background: #bdf5d6; color: #092e22; }
-.evo-example { display: grid; grid-template-columns: minmax(150px, .55fr) 1fr 1fr; align-items: center; gap: 4%; min-height: 340px; }
-.evo-figure { width: 100%; height: auto; }
-.evo-example h2 { font-size: clamp(34px, 4.4vw, 72px); line-height: 1.03; letter-spacing: -.05em; text-wrap: balance; }
-.evo-example p { margin: 20px 0; line-height: 1.6; max-width: 45ch; color: #e2f3ea; }
-.evo-sample { padding: clamp(18px, 3vw, 44px); background: #ffffff0c; border: 1px solid #ffffff33; border-radius: 20px; }
-.evo-sample small { font: 12px var(--mono); color: #bdf5d6; }
-.evo-sample table { width: 100%; text-align: right; border-collapse: collapse; }
-.evo-sample table, .evo-sample h3 { margin-top: 16px; }
-.evo-sample :is(td, th) { padding: 9px 0; border-bottom: 1px solid #ffffff22; }
-.evo-sample th:first-child { text-align: left; font-weight: 500; }
-.evo-sample tfoot { font-weight: 700; }
-@media (max-width: 720px) {
-  .evo-figure { width: 140px; }
-  .evo-example { grid-template-columns: 1fr; gap: 28px; }
-  .evo-choices button { padding: 12px; font-size: 14px; }
+.evo-studio { background: #082b21; color: #f4fcf6; overflow: clip; }
+.evo-studio .rg-wrap { display: grid; grid-template-columns: .86fr 1.14fr; align-items: center; gap: 8%; }
+.campus .evo-studio :is(.rg-mono, em) { color: #a2e9bc; }
+.evo-studio .rg-wrap > div:first-child > p:not(.rg-mono) { color: #c1d9ce; }
+.evo-orbit { position: relative; display: grid; place-items: center; height: 280px; margin-top: 32px; }
+.evo-orbit i { width: 90%; aspect-ratio: 2.7; position: absolute; border: 1px solid #9aecbc50; border-radius: 50%; transform: rotate(-18deg); }
+.evo-orbit i:nth-child(2) { transform: rotate(18deg); }
+.evo-orbit i:nth-child(3) { transform: rotate(0); width: 75%; aspect-ratio: 1.25; border-style: dashed; }
+.evo-orbit i::before { content: ''; position: absolute; background: #b6ffcc; width: 8px; height: 8px; border-radius: 50%; top: 48%; left: -4px; }
+.evo-orbit i:nth-child(2)::before { left: auto; right: -4px; }
+.evo-console {
+  --ink: #102d22; --ink-70: #466458; --brand: #116645; --rule: #d9e6de; --brand-wash: #eaf5ee;
+  --pad: clamp(22px, 2.5vw, 36px);
+  padding: var(--pad); background: #fcfdf9; color: var(--ink);
+  border-radius: 24px; border: 1px solid #ffffffb0;
+}
+.evo-title { display: flex; align-items: center; gap: 10px; font-size: 23px; font-weight: 600; letter-spacing: -.04em; }
+.evo-title img { width: 36px; }
+.evo-title > span { margin-left: auto; color: var(--brand); font: 500 13px var(--mono); letter-spacing: .04em; }
+.evo-title > span span { color: #647a70; }
+.evo-console small { display: block; color: var(--ink-70); font: 12px/1.5 var(--sans); }
+.evo-console > small { padding-top: 15px; border-top: 1px solid var(--rule); }
+.evo-console .switch-row {
+  position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+  margin: 18px 0 22px; background: #eef2ec; border-radius: 12px; padding: 4px;
+}
+.evo-console .switch-row::before {
+  content: ''; position: absolute; inset: 4px auto 4px 4px; width: calc(25% - 2px);
+  border-radius: 9px; background: #103e2c; transform: translateX(calc(100% * var(--tab)));
+  transition: transform .4s cubic-bezier(.22,.8,.22,1);
+}
+.campus .evo-console .switch-row button {
+  z-index: 1; padding: 0; border: none; background: transparent; color: var(--ink-70);
+  transition: color .22s; min-height: 40px;
+}
+.campus .evo-console .switch-row button[aria-pressed=true] { color: white; }
+.campus .evo-console .switch-row button:hover:not([aria-pressed=true]) { color: var(--ink); }
+.evo-chat { font-size: 15.5px; line-height: 1.5; }
+.evo-chat > p { width: fit-content; max-width: 90%; margin-left: auto; padding: 11px 16px; background: #e1f2e7; border-radius: 16px 16px 4px 16px; }
+.evo-reply { padding: 18px 0 22px; }
+.evo-reply b { display: flex; align-items: center; gap: 7px; margin-bottom: 6px; font-weight: 600; }
+.evo-reply b img { width: 23px; }
+.evo-reply > p { color: #354e42; }
+.evo-result { margin-top: 16px; border: 1px solid var(--rule); background: white; padding: 16px 18px; border-radius: 14px; }
+.evo-result small { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--brand); font-weight: 550; }
+.evo-result strong { display: block; margin-top: 8px; font-weight: 550; }
+.evo-result .evo-time, .evo-mark strong { font-size: 25px; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.evo-result .evo-time { display: flex; align-items: center; gap: 12px; }
+.evo-time span, .evo-time svg { color: #688075; }
+.evo-mark { display: flex; align-items: baseline; justify-content: space-between; }
+.evo-mark span { display: flex; width: 40%; gap: 4px; }
+.evo-mark i, .evo-bars span, .evo-bars i { height: 7px; border-radius: 3px; background: var(--rule); display: block; }
+.evo-mark i { flex: 1; }
+.evo-mark i:not(:last-child), .evo-bars i { background: #23935f; transform-origin: left; }
+.evo-bars > div { display: grid; align-items: center; grid-template-columns: 56px 1fr 34px; gap: 12px; margin-top: 11px; font-size: 14px; }
+.evo-result button { display: flex; align-items: center; gap: 10px; margin-top: 14px; padding: 11px 15px; border: 0; border-radius: 8px; background: var(--brand); color: white; font: 600 14px var(--sans); cursor: pointer; transition: background .2s, transform .15s; }
+.evo-result button:hover { background: #083c29; }
+.evo-result button:active { transform: scale(.97); }
+@media (max-width: 850px) {
+  .evo-studio .rg-wrap { grid-template-columns: 1fr; gap: 28px; }
+  .evo-orbit { height: 170px; max-width: 300px; margin: 26px auto 0; }
+  .evo-console { --pad: 16px; border-radius: 18px; }
+  .evo-console .switch-row button { font-size: 12px; }
+  .evo-title { font-size: 19px; }
+  .evo-title img { width: 30px; }
+  .evo-console > small { font-size: 11px; padding-top: 10px; }
+  .evo-result .evo-time, .evo-mark strong { font-size: 21px; }
+}
+.evo-orbit .evo-face { width: clamp(210px, 18vw, 270px); z-index: 1; overflow: visible; }
+.evo-eyes { transform-box: fill-box; transform-origin: center; }
+.motion-on .evo-face {
+  translate: 0 calc(var(--pass, 0) * -60px);
+  rotate: calc(var(--pass, 0) * 20deg);
+  animation: evo-hover 4.6s ease-in-out infinite !important;
+}
+.motion-on .evo-eyes { animation: evo-blink 5.2s ease-in-out infinite !important; }
+.motion-on .evo-signal path { animation: evo-wave 2.8s ease-in-out infinite !important; }
+.motion-on .evo-signal path:nth-child(2) { animation-delay: .16s !important; }
+.motion-on .evo-signal path:nth-child(3) { animation-delay: .32s !important; }
+.motion-on .evo-orbit i { rotate: calc(var(--pass, 0) * 48deg); animation: none; }
+.motion-on .evo-orbit i:nth-child(2) { rotate: calc(var(--pass, 0) * -32deg); }
+.motion-on .evo-orbit i:nth-child(3) { animation: evo-spin 38s linear infinite !important; }
+@keyframes evo-hover {
+  0%, 100% { transform: translateY(5px) rotate(-5deg); }
+  50% { transform: translateY(-13px) rotate(6deg); }
+}
+@keyframes evo-blink {
+  0%, 40%, 45%, 78%, 83%, 100% { transform: scaleY(1); }
+  42%, 80% { transform: scaleY(.07); }
+}
+@keyframes evo-wave { 0%, 70%, 100% { opacity: .3; } 30% { opacity: 1; } }
+@keyframes evo-spin { to { transform: rotate(360deg); } }
+@media (max-width: 850px) {
+  .evo-orbit .evo-face { width: 148px; }
+  .motion-on .evo-face { translate: 0 calc(var(--pass, 0) * -23px); }
+}
+
+/* All examples share the same grid cell so a tab change never shifts
+   the pin point or the content below the demo. */
+.evo-track { height: 120svh; pointer-events: none; }
+.evo-panels { display: grid; }
+.evo-chat {
+  grid-area: 1 / 1; min-width: 0;
+  transition: opacity .26s .09s ease-out, transform .4s .06s cubic-bezier(.22,.8,.22,1);
+}
+.evo-chat[aria-hidden="true"] {
+  visibility: hidden; pointer-events: none; opacity: 0; transform: translateY(8px);
+  transition: opacity .14s, visibility 0s .14s;
+}
+.evo-progress { height: 2px; margin: -10px 4px 18px; background: var(--brand-wash); }
+.evo-progress i {
+  display: block; height: 100%; background: var(--brand);
+  transform-origin: left; transform: scaleX(var(--progress, 0));
+}
+.evo-chat[aria-hidden="false"] :is(.evo-bars i, .evo-mark i) {
+  animation: fill-score .52s .14s cubic-bezier(.2,.7,.2,1) backwards;
+}
+.evo-face > g:first-of-type { transition: transform .38s cubic-bezier(.2,.7,.2,1); }
+.motion-on .evo-orbit i:first-child { rotate: calc(var(--progress, 0) * 110deg - 55deg); }
+.motion-on .evo-orbit i:nth-child(2) { rotate: calc(55deg - var(--progress, 0) * 110deg); }
+.motion-on .evo-studio { padding-block: clamp(36px, 6svh, 72px); }
+@media (max-width: 850px) {
+  .motion-on .evo-studio .rg-wrap { gap: 18px; }
+  .motion-on .evo-studio .rg-wrap > :first-child { position: relative; }
+  .motion-on .evo-studio h2 { font-size: 36px; margin: 8px 0 20px; }
+  .motion-on .evo-studio .rg-wrap > :first-child > p:not(.rg-mono) { font-size: 14px; line-height: 1.4; }
+  .motion-on .evo-orbit { position: absolute; top: -12px; right: 0; width: 30%; height: 90px; margin: 0; }
+  .motion-on .evo-orbit .evo-face { width: min(21vw, 98px); translate: none; }
+  .motion-on .evo-console .switch-row { margin: 12px 0 18px; }
+  .motion-on .evo-chat { font-size: 14px; min-height: 0; line-height: 1.4; }
+  .motion-on .evo-reply { padding: 12px 0; }
+  .motion-on .evo-result { padding: 10px 12px; margin-top: 10px; }
+  .motion-on .evo-studio .evo-console { translate: none; }
 }

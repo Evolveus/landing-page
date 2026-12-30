@@ -1,0 +1,136 @@
+/* The artwork owns these transitions. The rail and the button stay put. */
+.catalogue-card {
+  --art-active: 0;
+  --art-ease: cubic-bezier(.2, .75, .22, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .catalogue-card:hover { --art-active: 1; }
+}
+
+.catalogue-card:focus-within,
+.catalogue-card:active { --art-active: 1; }
+
+.motion-on {
+  .catalogue-art :is(.catalogue-stack span, .hf-canvas, .hf-conversation, .hf-chat-question, .hf-chat-answer) {
+    transition: translate .42s var(--art-ease), rotate .42s var(--art-ease), border-color .24s;
+  }
+
+  /* Fan the three volumes, keeping the centre title on the baseline. */
+  .catalogue-art .catalogue-stack span:first-child {
+    rotate: calc(-1.4deg * var(--art-active));
+    translate: calc(-2% * var(--art-active)) 0;
+  }
+  .catalogue-art .catalogue-stack span:nth-child(2) {
+    translate: calc(4% - 4% * var(--art-active)) 0;
+    transition-delay: 35ms;
+  }
+  .catalogue-art .catalogue-stack span:last-child {
+    rotate: calc(1.4deg * var(--art-active));
+    translate: calc(2% * var(--art-active)) 0;
+    transition-delay: 65ms;
+  }
+
+  /* Bring the sketch and conversation together, then draw the ticks. */
+  .catalogue-art .hf-canvas { rotate: calc(4deg * var(--art-active)); }
+  .catalogue-art .hf-conversation {
+    rotate: calc(-4deg * var(--art-active));
+    transition-delay: 45ms;
+  }
+  .catalogue-art .hf-canvas path:last-child {
+    stroke-dasharray: 40;
+    stroke-dashoffset: calc(40 - 40 * var(--art-active));
+    transition: stroke-dashoffset .4s var(--art-ease) 95ms;
+  }
+
+  /* Step through both test cases before highlighting the summary. */
+  .catalogue-art .hf-tests > * {
+    opacity: calc(.78 + .22 * var(--art-active));
+    translate: 0 calc(-3px * var(--art-active));
+    transition: translate .32s var(--art-ease), opacity .24s;
+  }
+  .catalogue-art .hf-tests :nth-child(2) { transition-delay: 70ms; }
+  .catalogue-art .hf-tests b { transition-delay: 140ms; }
+  .catalogue-art .hf-window i {
+    scale: calc(1 + .4 * var(--art-active));
+    transition: scale .3s var(--art-ease);
+  }
+
+  .catalogue-art .catalogue-lock svg {
+    scale: calc(1 + .1 * var(--art-active));
+    translate: 0 calc(-3px * var(--art-active));
+    transition: scale .42s var(--art-ease), translate .42s var(--art-ease);
+  }
+  .catalogue-art .catalogue-lock span::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    vertical-align: middle;
+    border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 0 calc(4px * var(--art-active)) var(--brand-pale);
+    transition: box-shadow .32s var(--art-ease) 75ms;
+  }
+
+  /* The underline follows the marked words even when they wrap. */
+  .catalogue-art .hf-paper mark {
+    text-decoration: underline var(--brand);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-color: color-mix(in srgb, var(--brand) calc(100% * var(--art-active)), transparent);
+    transition: text-decoration-color .3s;
+  }
+  .catalogue-art .hf-rubric b {
+    display: inline-block;
+    scale: calc(1 + .42 * var(--art-active));
+    transition: scale .34s var(--art-ease);
+  }
+  .catalogue-art .hf-rubric span:nth-child(2) b { transition-delay: 65ms; }
+  .catalogue-art .hf-rubric span:nth-child(3) b { transition-delay: 130ms; }
+
+  /* The bars retain their relative heights. */
+  .catalogue-art .hf-bars i {
+    transform-origin: bottom;
+    scale: 1 calc(.82 + .18 * var(--art-active));
+    transition: scale .42s var(--art-ease);
+  }
+  .catalogue-art .hf-bars i:nth-child(2), .catalogue-art .catalogue-trend circle:nth-of-type(2) { transition-delay: 30ms; }
+  .catalogue-art .hf-bars i:nth-child(3), .catalogue-art .catalogue-trend circle:nth-of-type(3) { transition-delay: 60ms; }
+  .catalogue-art .hf-bars i:nth-child(4), .catalogue-art .catalogue-trend circle:nth-of-type(4) { transition-delay: 90ms; }
+  .catalogue-art .hf-bars i:nth-child(5), .catalogue-art .catalogue-trend circle:nth-of-type(5) { transition-delay: 120ms; }
+  .catalogue-art .hf-bars i:nth-child(6), .catalogue-art .catalogue-trend circle:nth-of-type(6) { transition-delay: 150ms; }
+  .catalogue-art .hf-bars i:nth-child(7) { transition-delay: 180ms; }
+  .catalogue-art .hf-bars i:nth-child(8) { transition-delay: 210ms; }
+  .catalogue-art .catalogue-trend circle {
+    transform-origin: center;
+    transform-box: fill-box;
+    scale: calc(1 + .45 * var(--art-active));
+    transition: scale .35s var(--art-ease);
+  }
+
+  .catalogue-art .hf-chat-question { translate: calc(-7px * var(--art-active)) 0; }
+  .catalogue-art .hf-chat-answer {
+    translate: calc(6px * var(--art-active)) 0;
+    transition-delay: 60ms;
+  }
+  .catalogue-art .evo-mini {
+    rotate: calc(-16deg * var(--art-active));
+    scale: calc(1 + .16 * var(--art-active));
+    transition: rotate .4s var(--art-ease), scale .4s var(--art-ease);
+  }
+
+  .catalogue-art .catalogue-lab i:not(:nth-child(5n)) {
+    translate: 0 calc(-3px * var(--art-active));
+    background-color: color-mix(in srgb, var(--brand) calc(68% * var(--art-active)), var(--brand-pale));
+    transition: translate .28s var(--art-ease), background-color .28s;
+    transition-delay: calc(var(--seat) * 11ms * var(--art-active));
+  }
+}
+
+
+@media (hover: none) {
+  .catalogue-card:active .catalogue-art { background-color: var(--brand-pale); }
+  .catalogue-card:hover .catalogue-art > * { scale: 1; }
+}

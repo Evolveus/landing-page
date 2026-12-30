@@ -56,10 +56,10 @@ const GRAPHS = [
 ];
 // Each field gets its own arrangement so labels glide to new places on change.
 const GRAPH_LAYOUTS = [
-  [[39, 45], [14, 22], [76, 19], [22, 78], [62, 83], [86, 59], [53, 23]],
-  [[55, 50], [18, 30], [82, 24], [14, 70], [40, 82], [80, 76], [42, 18]],
+  [[39, 45], [19, 25], [79, 31], [22, 78], [62, 83], [86, 59], [52, 15]],
+  [[55, 50], [18, 30], [82, 24], [19, 70], [40, 82], [80, 76], [42, 18]],
   [[45, 40], [80, 20], [16, 45], [70, 78], [30, 80], [88, 52], [22, 15]],
-  [[50, 52], [24, 20], [16, 62], [78, 30], [84, 70], [46, 85], [60, 16]],
+  [[50, 52], [24, 20], [23, 70], [78, 30], [84, 70], [46, 85], [60, 16]],
 ];
 const GRAPH_BRIDGES = [[0, 1], [0, 6], [0, 3], [6, 2], [2, 5], [3, 4], [4, 5], [0, 5]];
 const GRAPH_SETS = GRAPHS.map((graph, g) => {
@@ -82,17 +82,11 @@ function GraphLayer({ graph, selected, outgoing }) {
   </svg>;
 }
 
-function KnowledgeGraph() {
+export function KnowledgeGraph() {
   const [field, setField] = useState(0);
   const [previous, setPrevious] = useState(null);
   const [selected, setSelected] = useState(0);
-  const [hovered, setHovered] = useState(false);
   const show = (next) => { setPrevious(field); setField(next); setSelected(0); };
-  useEffect(() => {
-    if (hovered) return;
-    const timer = window.setTimeout(() => show((field + 1) % GRAPH_SETS.length), 2000);
-    return () => window.clearTimeout(timer);
-  }, [field, hovered]);
   useEffect(() => {
     if (previous === null) return;
     const done = window.setTimeout(() => setPrevious(null), 700);
@@ -100,7 +94,7 @@ function KnowledgeGraph() {
   }, [previous, field]);
   const graph = GRAPH_SETS[field];
   const topic = graph.topics[selected];
-  return <div className={`hf-knowledge-graph hf-dense-graph ${hovered ? 'is-held' : ''}`} onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => setHovered(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setHovered(false); }}>
+  return <div className="hf-knowledge-graph hf-dense-graph is-held">
     <div className="hf-graph-map" aria-label={`Sample knowledge graph: ${graph.field}, ${graph.unit}`}>
       <div className="hf-graph-field" key={`field-${field}`}><span>{graph.field}</span><b>{graph.unit}</b></div>
       {previous !== null && previous !== field && <GraphLayer key={`out-${previous}`} graph={GRAPH_SETS[previous]} selected={-1} outgoing />}
@@ -243,6 +237,10 @@ const FEATURES = [
   { id: 'scale', n: '07', title: 'Big cohorts. A responsive experience.', body: 'Built for scalability and low latency, so assessments keep moving as more students join.', type: 'compact', visual: <div className="hf-scale"><span className="hf-scale-pulse" aria-hidden="true">{[15, 15, 35, 70, 30, 15, 15, 15, 35, 70, 30, 15, 15, 15, 35, 70, 30, 15].map((h, i) => <i key={i} style={{ height: `${h}%` }} />)}</span><span>Built to keep up <b>↗</b></span></div> },
 ];
 
+export function FeatureIllustration({ name }) {
+  return FEATURES.find(feature => feature.id === name)?.visual;
+}
+
 const HERO_EXTRAS = [
   { id: 'bank', title: 'Good questions deserve another semester.', visual: <OrbitVisual index={8} /> },
   { id: 'notes', title: 'Your course notes. A starting point for questions.', visual: <OrbitVisual index={9} /> },
@@ -254,7 +252,7 @@ export function AssessmentFeatures() {
   return <section className="hf-features" id="features" aria-labelledby="hf-features-title"><NetworkTexture /><div className="rg-wrap">
     <Rv className="hf-section-heading"><div><p className="hf-eyebrow">The assessment toolkit</p><h2 id="hf-features-title">Every question type.<br /><em>Every step covered.</em></h2></div><p>More than a place to take a test. Everything you need to bring out what your students know.</p></Rv>
     <div className="hf-feature-grid">{FEATURES.map((f, i) => <Rv as="article" key={f.id} className={`hf-feature hf-feature--${f.id} ${f.type ? `hf-feature--${f.type}` : ''}`} delay={i % 3 * 65}><div className="hf-feature-visual" aria-hidden="true">{f.visual}</div><div className="hf-feature-copy"><span className="hf-feature-number">{f.n} /</span><h3>{f.title}</h3><p>{f.body}</p></div></Rv>)}</div>
-    <Rv className="hf-knowledge-section" id="knowledge-graph"><div><p className="hf-eyebrow">A connected view</p><h3>Knowledge doesn’t<br /><em>live in isolation.</em></h3><p>Explore how topics relate to questions and learning outcomes. Hover to pause, then select a topic to see its questions, outcomes, and how the class is doing. Sample units from four fields.</p><span className="hf-graph-caption">Interactive concept illustration</span></div><KnowledgeGraph /></Rv>
+    <Rv className="hf-knowledge-section" id="knowledge-graph"><div><p className="hf-eyebrow">A connected view</p><h3>Knowledge doesn’t<br /><em>live in isolation.</em></h3><p>Explore how topics relate to questions and learning outcomes. Select a topic to see its questions, outcomes, and how the class is doing. Sample units from four fields.</p><span className="hf-graph-caption">Interactive concept illustration</span></div><KnowledgeGraph /></Rv>
     <Rv className="hf-features-foot"><span>The whole assessment workflow, connected.</span><a className="hf-text-link" href="/product">Take a closer look <Icon name="arrowRight" size={15} /></a></Rv>
   </div></section>;
 }

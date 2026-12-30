@@ -1,0 +1,32 @@
+.campus .evo-stage { isolation: auto; }
+.evo-flight {
+  position: fixed;
+  left: 0; top: 0; width: 0; height: 0;
+  z-index: 10;
+  pointer-events: none;
+  will-change: transform;
+}
+.evo-sprite { position: absolute; left: -120px; top: -120px; width: 240px; height: 240px; }
+.evo-flight .evo-sprite .evo-face, .evo-accessories {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  overflow: visible; translate: none; rotate: none;
+}
+.motion-on .evo-flight .evo-sprite .evo-face { animation: none !important; }
+.motion-on .evo-sprite { animation: evo-hover 4.6s ease-in-out infinite; }
+.evo-accessories g, .evo-flight .evo-signal { opacity: 0; transform-origin: center; transform: scale(.75); transition: opacity .25s, transform .42s cubic-bezier(.2,.8,.25,1.3); }
+.evo-flight:is([data-scene="hero"], [data-scene="campus"]) .evo-cap,
+.evo-flight:is([data-scene="insights"], [data-scene="map"]) .evo-specs,
+.evo-flight:is([data-scene="hero"], [data-scene="catalogue"], [data-scene="footer"]) .evo-stars,
+.evo-flight:is([data-scene="demo"], [data-scene="contact"]) .evo-signal { opacity: 1; transform: none; }
+.evo-flight .evo-cap { transform: translateY(-30px); }
+.evo-flight[data-scene="hero"] .evo-cap { transform: rotate(-11deg); }
+.evo-flight[data-scene="enroute"] { transition: opacity .3s; }
+.evo-flight .evo-eyes { translate: calc(var(--gaze, 0) * 8px) 0; transition: translate .35s ease-out; }
+.evo-flight[data-scene="enroute"] .evo-wings { opacity: 1; transform: none; }
+.evo-wings path { transform-origin: 50% 45%; animation: evo-flap .68s ease-in-out infinite alternate; }
+.evo-stars path { transform-origin: center; transform-box: fill-box; animation: evo-twinkle 2.4s ease-in-out infinite; }
+.evo-stars path + path { animation-delay: -1.1s; }
+@keyframes evo-flap { to { transform: scaleY(.35); } }
+@keyframes evo-twinkle { 50% { transform: rotate(38deg) scale(.55); opacity: .5; } }

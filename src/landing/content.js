@@ -42,16 +42,16 @@ export const PRODUCT_PAGE = {
   eyebrow: 'Product',
   title: 'How Evolveus works',
   sub: 'Each student’s next step comes out of the whole exam. Here is every part of it, in the order it runs. For the short version, see',
-  walk: 'the walkthrough on the home page',
+  walk: 'the feature showcase',
 };
 
 /* The sections of /product that the home page's walkthrough covers, and
    the step each one links back to. */
 export const PRODUCT_WALK = {
-  before: { href: '/#before', label: 'Walkthrough · step 01' },
-  security: { href: '/#security', label: 'Walkthrough · step 02' },
-  marking: { href: '/#marking', label: 'Walkthrough · step 03' },
-  reports: { href: '/#reports', label: 'Walkthrough · step 04' },
+  before: { href: '/#before', label: 'Question banks' },
+  security: { href: '/#security', label: 'Exam monitoring' },
+  marking: { href: '/#marking', label: 'Coding assessment' },
+  reports: { href: '/#reports', label: 'Course reports' },
 };
 
 export const TRUST = {
